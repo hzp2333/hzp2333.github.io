@@ -4,10 +4,28 @@
 在 2023 年刷到《HI-FI RUSH》游戏测评视频时，我就对这个游戏充满期待，不过那时候还是太贵了，最近打折进行了入手。我在**普通难度模式**下完整游戏流程是 **10 小时**左右，类型是**线性关卡**的**动作游戏**。
 
 ![steam时长](/img/感受节拍.zh-cn-1795925382664.webp)
+我认为《完美音浪》有几大特色让我拥有了新的体验：
 
-我认为《完美音浪》有三大特色让我拥有了新的体验：
+## BGM ：摇滚的鼓点
 
-{{< bilibili BV1QM4y1X7xC>}}
+{{< music url="/music/Shuichi Kobori - I Got This.mp3" name=" I Got This" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
+
+{{< music url="/music/Shuichi Kobori - The Pulse.mp3" name=" The Pulse" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
+
+{{< music url="/music/Shuichi Kobori - So This Is Where the Magic Happens.mp3" name="So This Is Where the Magic Happens" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
+
+{{< music url="/music/Shuichi Kobori - The Pulse.mp3" name=" The Pulse" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
+
+{{< music url="/music/Shuichi Kobori - The Rush.mp3" name="The Rush" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
+
+{{< music url="/music/The Glass Pyramids - My Heart Feels No Pain.mp3" name=" My Heart Feels No Pain" artist="The Glass Pyramids" cover="/images/hifirush.png" >}} 
+
+{{< music url="/music/REO - Dev Engine.mp3" name=" REO" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
+
+
+
+
+
 ## 美漫风格
 
 HIFI-RUSH 延续了美漫的表达方式，夸张的动作表现、鲜明的色彩[^1]、充满个性的角色设计😚。
@@ -94,6 +112,15 @@ HIFI-RUSH 延续了美漫的表达方式，夸张的动作表现、鲜明的色�
 **混战中的特效。** 本作拥有丰富的打击效果与提示，而混战中各个特效又会互相重叠，导致视野卡顿。不过游戏中有透明度调整，默认设置下特效可能会挡住怪物，导致被偷袭。
 
 **节奏固定。** 考虑到冗长的设计与战斗兼容性，本作的节拍似乎是均匀的节拍设计，在后续解锁其他难度和 BOSS RUSH 挑战后，节拍依旧保持匀称，只是同步越来越快。在 BOSS 秒杀格挡机制中才会有不同的节奏点。
+
+目前 bgm 主要是摇滚，相对最不摇滚主题的就是贝多芬的交响曲，不过个人觉得加一些强鼓点的忧郁蓝调其实也会很不错。
+
+顺便这里放一个我很喜欢的，同为美漫三渲二风格的游戏 经营策略类游戏《**超英派遣**》（dispatch）的 BGM。我很喜欢这类电影化叙事的美漫风格游戏。
+
+{{< music url="/music/Andrew Arcadi - Mecha Man.mp3" name="Mecha Man" artist="Andrew Arcadi" cover="/images/dispatch.png" >}} 
+
+{{< music url="/music/Andrew Arcadi - Easier If We Fly.mp3" name="Easier If We Fly" artist="Andrew Arcadi" cover="/images/dispatch.png" >}} 
+
 
 **似乎是经费？** 第三章以后，玩家经过一个过场直接来到了第四关，这个过场相当莫名其妙。个人猜测是经费不足导致的。然而这也体现了开发者的聪明，似乎优先做了开头和后期，而把经费不足的环节放在中间过渡部分毫无疑问是游戏质量最优化的决策。
 
