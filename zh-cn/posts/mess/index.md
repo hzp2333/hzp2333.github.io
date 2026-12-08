@@ -124,7 +124,7 @@ $$
 
 $$
 \begin{cases}
-\text{生存部门:}X=AL_A^{1-\gamma_A}H_A^{\gamma_A} \\\\
+\text{生存部门:}X=AL_A^{1-\gamma_A}H_A^{\gamma_A} \\
 \text{效用部门:}Y=BL_B^{1-\gamma_B}H_B^{\gamma_B}
 \end{cases}
 $$
@@ -145,9 +145,9 @@ $$
 
 $$
 \begin{cases}
-\text{生存部门:}&X=AL_1^{1-\gamma}H_1^\gamma\\\\
-\text{效用部门:}&Y=BL_2^{1-\gamma}H_2^\gamma\\\\
-\text{土地:}&L_1+L_2=L\\\\
+\text{生存部门:}&X=AL_1^{1-\gamma}H_1^\gamma\\
+\text{效用部门:}&Y=BL_2^{1-\gamma}H_2^\gamma\\
+\text{土地:}&L_1+L_2=L\\
 \text{劳动:}&H_1+H_2=H&
 \end{cases}
 $$
@@ -173,29 +173,29 @@ $$
 \frac{\partial V}{\partial L_1}=\frac{(1-\gamma)(1-\beta)}{L_1}-\frac{(1-\gamma)\beta}{L-L_1}=0
 $$
 $$
-L_1^\*=(1-\beta)L,\quad L_2^\*=\beta L
+L_1^*=(1-\beta)L,\quad L_2^*=\beta L
 $$
 同理，
 
 $$
 \frac{\partial V}{\partial H_1}=\frac{\gamma(1-\beta)}{H_1}-\frac{\gamma\beta}{H-H_1}=0
 $$
-$$H_1^\*=(1-\beta)H,\quad H_2^\*=\beta H$$
+$$H_1^*=(1-\beta)H,\quad H_2^*=\beta H$$
 要素决策后，接下来代入产品决策 $X=AL_1^{1-\gamma}H_1^\gamma$。
 
 $$
-\begin{aligned}X^{\*}&=A\left(L_{1}^{\*}\right)^{1-\gamma}(H_{1}^{\*})^{\gamma}=A[(1-\beta)L]^{1-\gamma}[(1-\beta)H]^{\gamma}\\\\&=A\left(1-\beta\right)L^{1-\gamma}H^{\gamma}\end{aligned}
+\begin{aligned}X^{*}&=A\left(L_{1}^{*}\right)^{1-\gamma}(H_{1}^{*})^{\gamma}=A[(1-\beta)L]^{1-\gamma}[(1-\beta)H]^{\gamma}\\ &=A\left(1-\beta\right)L^{1-\gamma}H^{\gamma}\end{aligned}
 $$ 人均水平再除以 H,
 
 $$
 \begin{aligned}
-x&=A(1-\beta)\left(\frac{H}{L}\right)^{\gamma-1} \\\\ y&=B\beta\left(\frac{H}{L}\right)^{\gamma-1}
+x&=A(1-\beta)\left(\frac{H}{L}\right)^{\gamma-1} \\ y&=B\beta\left(\frac{H}{L}\right)^{\gamma-1}
 \end{aligned}
 $$
 产品决策后，代入效用 $U=x^{1-\beta}y^{\beta}$，
 
 $$
-\begin{aligned}\mathrm{U}&=A\left(\frac{H}{L}\right)^{\gamma-1}\left(\frac{B}{A}\right)^\beta(1-\beta)^{1-\beta}\beta^\beta\\\\&=x\left(\frac{B}{A}\right)^\beta\left(\frac{\beta}{1-\beta}\right)^\beta\end{aligned}
+\begin{aligned}\mathrm{U}&=A\left(\frac{H}{L}\right)^{\gamma-1}\left(\frac{B}{A}\right)^\beta(1-\beta)^{1-\beta}\beta^\beta\\ &=x\left(\frac{B}{A}\right)^\beta\left(\frac{\beta}{1-\beta}\right)^\beta\end{aligned}
 $$
 
 {{< admonition type=question  title="为什么提取x" open=false >}}
@@ -259,7 +259,7 @@ $$
 
 而此时又有：$\mathrm{d}M=g_A+(\gamma-1)g_H=0$
 
-> $M$ 趋于均衡的 $M^\*$ 的过程就是 $dM$ 靠近 0 的过程。
+> $M$ 趋于均衡的 $M^*$ 的过程就是 $dM$ 靠近 0 的过程。
 
 ### 定理三：人均效用增长率和两个部门的增长率
 
@@ -282,7 +282,7 @@ $$
 对 ln (X) 的 t 求导。
 
 $$
-\begin{aligned}&\frac{d\ln X(t)}{dt}=\frac{d\ln X(t)}{dX(t)}\frac{dX(t)}{dt}\\\\&=\frac{\frac{dX(t)}{X(t)}}{dt}=\frac{\dot{X}(t)}{X(t)}=g(\text{增长速率})\end{aligned}
+\begin{aligned}&\frac{d\ln X(t)}{dt}=\frac{d\ln X(t)}{dX(t)}\frac{dX(t)}{dt}\\ &=\frac{\frac{dX(t)}{X(t)}}{dt}=\frac{\dot{X}(t)}{X(t)}=g(\text{增长速率})\end{aligned}
 $$
 
 {{< /admonition >}}

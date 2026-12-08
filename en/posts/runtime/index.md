@@ -380,7 +380,7 @@ The effect looks like this:
 
 ### How to change
 
-In `<your blog>\assets\css\_custom.scss`, add the following:
+In `<your blog>\assets\css_custom.scss`, add the following:
 
 > If you previously customized heading styles, remember to delete them.
 
@@ -627,98 +627,6 @@ In `<your blog>\assets\css\_custom.scss`, add the following:
 }
 
 ```
-
-
-## Rendering math formulas in the blog
-
-Although the **[LoveIt](https://hugoloveit.com/zh-cn/theme-documentation-content/#%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F)** theme provides math formula support via [KaTeX](https://katex.org/), I personally think the experience is not as good as [MathJax](https://www.mathjax.org/).
-
-To use `MathJax`, first create `mathjax.html` in `<your blog>\layouts\partials`.
-
-`mathjax.html`: right-click on the site's formulas to support copying the formula code.
-
-![As shown](/img/Hugo中英文建站.zh-cn-1759032235608.webp)
-
-```html
-{{ if .Params.math }}
-<script>
-  MathJax = {
-    tex: {
-      inlineMath: [["$", "$"]],
-    },
-    displayMath: [
-      ["$$", "$$"],
-      ["\[\[", "\]\]"],
-    ],
-    svg: {
-      fontCache: "global",
-    },
-  };
-</script>
-<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-<script
-  id="MathJax-script"
-  async
-  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
-></script>
-{{ end }}
-```
-
-Then add the call in `<your blog>\layouts\partials\header.html`:
-
-```html
-{{ partial "mathjax.html" . }}
-```
-
-In each post, to enable math formula rendering, put this at the top:
-
-```
-Math = true
-```
-
-
-Since Hugo, when rendering Markdown documents, generates HTML based on syntax like `_`/`*`/`>>`, and some escaped-character text (like `\(`/`\)`/`\[`/`\]`/`\\`) gets escaped automatically, you need extra escape-character expressions in these places to enable automatic rendering:
-
-- `_` -> `\_`
-- `*` -> `\*`
-- `>>` -> `\>>`
-- `\(` -> `\\(`
-- `\)` -> `\\)`
-- `\[` -> `\\[`
-- `\]` -> `\\]`
-- `\\` -> `\\\\`
-
-For example, if I render the following formula:
-
-```
-\[
-V(\varepsilon)=\int_{0}^{T}F[t,\underbrace{y^{*}\left(t\right)+\varepsilon p\left(t\right)}_{y(t)},\underbrace{y^{*}\left(t\right)+\varepsilon p^{\prime}\left(t\right)}_{y^{’}\left(t\right)}]dt
-\]
-```
-
-It will actually become:
-
-\[
-V （\varepsilon）=\int_{0}^{T}F[t,\underbrace{y^{*}\left （t\right）+\varepsilon p\left （t\right）}_{y （t）},\underbrace{y^{*}\left （t\right）+\varepsilon p^{\prime}\left （t\right）}_{y^{’}\left （t\right）}]dt
-\]
-
-Only by converting to `\_` `^\*` `\\[ \\]` is it correct:
-
-```
-\\[
-V(\varepsilon)=\int\_{0}^{T}F[t,\underbrace{y^{\*}\left(t\right)+\varepsilon p\left(t\right)}\_{y(t)},\underbrace{y^{\*}\left(t\right)+\varepsilon p^{\prime}\left(t\right)}\_{y^{'}\left(t\right)}]dt
-\\]
-```
-
-\\[
-V （\varepsilon）=\int\_{0}^{T}F[t,\underbrace{y^{\*}\left （t\right）+\varepsilon p\left （t\right）}\_{y （t）},\underbrace{y^{\*}\left （t\right）+\varepsilon p^{\prime}\left （t\right）}\_{y^{'}\left （t\right）}]dt
-\\]
-
-But in my own experience, sometimes converting only half the commands in a formula is enough for it to render — how many commands to convert seems related to rendering complexity.
-
-For example, I render `$2\_i^\*-2_j^*$` — $2_i^\*-2_j^*$, and since the formula is simple, it renders the same whether or not I convert the commands.
-
-
 
 
 

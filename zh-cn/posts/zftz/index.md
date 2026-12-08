@@ -46,12 +46,12 @@
 三重差分：
 
 $$
-\begin{equation} \begin{aligned} Y_{ijt} =  \beta\_1 &+ \beta_2 High\\\_Space\\\_Capability_{ij<1958} \times SpaceRace_t \\\\
-& + \beta_3 High\\\_Space\\\_Capability\_{ij<1958} \times Post\\\_SpaceRace_t \\\\
-& + {\color{red}{\beta_4}} High\\\_Space\\\_Capability\_{ij<1958} \times SpaceRace \times Space\\\_Industry\_j \\\\
-& +  {\color{red}{\beta\_5}}  High\\\_Space\\\_Capability\\\_{ij<1958} \times Post\\\_SpaceRace\_t \times Space\\\_Industry_j \\\\
-& + TotalPre\\\_1958Patents\_{ij} \times \gamma\_t \\\\
-& + \delta\_i + \theta\_j + \gamma\_t + v\_{ijt} \end{aligned} \end{equation}
+\begin{equation} \begin{aligned} Y_{ijt} =  \beta_1 &+ \beta_2 High_Space_Capability_{ij<1958} \times SpaceRace_t \\
+& + \beta_3 High_Space_Capability_{ij<1958} \times Post_SpaceRace_t \\
+& + {\color{red}{\beta_4}} High_Space_Capability_{ij<1958} \times SpaceRace \times Space_Industry_j \\
+& +  {\color{red}{\beta_5}}  High_Space_Capability_{ij<1958} \times Post_SpaceRace_t \times Space_Industry_j \\
+& + TotalPre_1958Patents_{ij} \times \gamma_t \\
+& + \delta_i + \theta_j + \gamma_t + v_{ijt} \end{aligned} \end{equation}
 $$
 
 ${\color{red}{\beta_4}}$ 代表投资期间效应系数。
@@ -175,7 +175,7 @@ $$
 ### 识别策略
 
 $$
-\ln(Patents)\_{ict}=\sum\_{t=1931}^{1970}\beta\_t\cdot\ln(OSRDrate)\_{ic}\cdot Year\_t+\alpha_{ic}+\delta\_t+\varepsilon\_{ict}
+\ln(Patents)_{ict}=\sum_{t=1931}^{1970}\beta_t\cdot\ln(OSRDrate)_{ic}\cdot Year_t+\alpha_{ic}+\delta_t+\varepsilon_{ict}
 $$
 
 i 县，c 专利类别，t 年份，标准误聚类县级。
@@ -217,7 +217,7 @@ OSRD 后 5%投资与前 5%投资比较，短期效应和长期效应差距都很
 本文区分的方法是使用利用美国、英国、法国作为比较
 
 $$
-\begin{aligned} \ln(Patents)\_{ict} = & \sum\_{q=1}^4 \beta\_q \cdot 1\\{Country\_i = US\\}  \cdot 1\\{Class\_c \in \text{quartile } q\\} \cdot 1 \\{t > 1945 \\} \\\\ & + Country\_i \times Class\_c \\\\ & + Country\_i \times Post\_t \\\\ & + Class\_c \times Post\_t \\\\ & + \varepsilon\_{ict} \end{aligned}
+\begin{aligned} \ln(Patents)_{ict} = & \sum_{q=1}^4 \beta_q \cdot 1\{Country_i = US\}  \cdot 1\{Class_c \in \text{quartile } q\} \cdot 1 \{t > 1945 \} \\ & + Country_i \times Class_c \\ & + Country_i \times Post_t \\ & + Class_c \times Post_t \\ & + \varepsilon_{ict} \end{aligned}
 $$
 ![国别比较](/img/政府一次性投资与产业长期发展.zh-cn-20241215145332839.webp)
 ## 论文应当如何汇报

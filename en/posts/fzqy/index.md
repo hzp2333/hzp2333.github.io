@@ -122,7 +122,7 @@ This also helps explain why **explosive wealth growth and falling fertility seem
 The balanced growth path calculated in the author's model is:
 
 $$
-g\_{社会福利}=\beta(g\_{效应品}-g\_{生存品})
+g_{社会福利}=\beta(g_{效应品}-g_{生存品})
 $$
 > In research on economic growth (that is, macroeconomics), $g$ usually denotes a growth rate. The balanced growth path is the path of growth-rate changes implied by solving the model.
 
@@ -152,7 +152,7 @@ The system below is a nonlinear Volterra system. It was originally used to descr
 
 $$
 \begin{cases}
-\dot{\varepsilon}=-{\varepsilon }h\left\( \theta \right\)\\\\
+\dot{\varepsilon}=-{\varepsilon }h\left\( \theta \right\)\\
 \dot{\theta}=-{\theta }g\left\( \varepsilon \right)
 \end{cases}
 $$

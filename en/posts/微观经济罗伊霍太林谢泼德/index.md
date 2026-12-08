@@ -23,7 +23,7 @@
 
 Given the production function, minimize cost:
 $$
-\min \sum_{i=1}^{n} w_i x_i \\\\
+\min \sum_{i=1}^{n} w_i x_i \\
 \text{subject to } \bar{y} = f(x_1, x_2, \ldots, x_n)
 $$
 
@@ -32,26 +32,26 @@ $$
 \mathcal{L} = \sum_{i=1}^{n} w_i x_i - \lambda (\bar{y} - f(x_1, x_2, \ldots, x_n))
 $$
 
-Taking partial derivatives with respect to $x_i$ and $\lambda$ and setting them to zero, we solve for the optimal input $x_i^\*$ and substitute it into the cost function to obtain the minimum cost $\sum_{i=1}^{n} w_i x_i^\*$.
+Taking partial derivatives with respect to $x_i$ and $\lambda$ and setting them to zero, we solve for the optimal input $x_i^*$ and substitute it into the cost function to obtain the minimum cost $\sum_{i=1}^{n} w_i x_i^*$.
 
 Varian's textbook often uses geometric methods:
 $$
-\large \bbox[#def,10px,border: 5px solid]{\frac{\Delta x_2}{\Delta x_1} = -\frac{MP_1(x_1^\*, x_2^\*)}{MP_2(x_1^\*, x_2^\*)} = -\frac{w_1}{w_2}}
+\large \bbox[#def,10px,border: 5px solid]{\frac{\Delta x_2}{\Delta x_1} = -\frac{MP_1(x_1^*, x_2^*)}{MP_2(x_1^*, x_2^*)} = -\frac{w_1}{w_2}}
 $$
 
 ### Proof Process:
 
 $$
 \begin{align}
-x_j(\mathbf{w}, y) &= \frac{\partial c(\mathbf{w}, y)}{\partial w_j} \\\\
-&= \frac{\partial \sum_{i=1}^{n} w_i x_i}{\partial w_j} \\\\
+x_j(\mathbf{w}, y) &= \frac{\partial c(\mathbf{w}, y)}{\partial w_j} \\
+&= \frac{\partial \sum_{i=1}^{n} w_i x_i}{\partial w_j} \\
 &= x_j + \sum_{i=1}^{n} w_i \frac{\partial x_i}{\partial w_j}
 \end{align}
 $$
 
 Given the first-order condition from the Lagrangian:
 $$
-\frac{\partial \mathcal{L}}{\partial x_i} = w_i - \lambda f(x_1, \ldots, x_n) = 0 \\\\
+\frac{\partial \mathcal{L}}{\partial x_i} = w_i - \lambda f(x_1, \ldots, x_n) = 0 \\
 \Rightarrow w_i = \lambda f(x_1, \ldots, x_n)
 $$
 
@@ -81,7 +81,7 @@ $$
 (1)
 $$
 \begin{aligned}
-l &= \frac{\partial C}{\partial w} = \frac{2}{3} q \left(\frac{v}{w}\right)^{1/3} \\\\
+l &= \frac{\partial C}{\partial w} = \frac{2}{3} q \left(\frac{v}{w}\right)^{1/3} \\
 k &= \frac{\partial C}{\partial v} = \frac{1}{3} q \left(\frac{w}{v}\right)^{2/3}
 \end{aligned}
 $$
@@ -98,13 +98,13 @@ where $B = \left(\frac{3}{2}\right)^{2/3} 3^{1/3}$.
 
 Given budget constraints, maximize utility:
 $$
-\max u = f(x_1, x_2, \ldots, x_n) \\\\
+\max u = f(x_1, x_2, \ldots, x_n) \\
 \text{subject to } \sum_{i=1}^{n} x_i p_i = m
 $$
 
 Varian often uses geometric methods:
 $$
-\large \bbox[#def,10px,border: 5px solid]{\frac{\Delta x_2}{\Delta x_1} = -\frac{MU_1(x_1^\*, x_2^\*)}{MU_2(x_1^\*, x_2^\*)} = -\frac{p_1}{p_2}}
+\large \bbox[#def,10px,border: 5px solid]{\frac{\Delta x_2}{\Delta x_1} = -\frac{MU_1(x_1^*, x_2^*)}{MU_2(x_1^*, x_2^*)} = -\frac{p_1}{p_2}}
 $$
 
 ### Proof Process:
@@ -136,7 +136,7 @@ $$
 Given:
 $$
 \begin{aligned}
-u^1(x_1, x_2) &= \min\{x_1, x_2\} & e^1 = (30, 0) \\\\
+u^1(x_1, x_2) &= \min\{x_1, x_2\} & e^1 = (30, 0) \\
 v^2(p, y) &= \frac{y}{2 \sqrt{p_1 p_2}} & e^2 = (0, 20)
 \end{aligned}
 $$
@@ -156,7 +156,7 @@ $$
 
 Hotelling's lemma:
 $$
-\large \bbox[#def,10px,border: 5px solid]{y^\*(p) = \frac{d \pi(p)}{dp}}
+\large \bbox[#def,10px,border: 5px solid]{y^*(p) = \frac{d \pi(p)}{dp}}
 $$
 
 ### Proof Process:

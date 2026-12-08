@@ -75,8 +75,8 @@ $$
 
 $$
 \begin{align}
-\beta & = \frac{\ln Y\_{n+1}-\ln Y\_{n}}{X\_{n+1}-X\_{n}}\\\\
-&=\frac{\ln \frac{Y\_{n+1}}{Y\_{n}}}{X\_{n+1}-X\_{n}}=  \frac{\ln (1+\frac{Y\_{n+1}-Y\_{n}}{Y\_{n}})}{\Delta X}\\\\
+\beta & = \frac{\ln Y_{n+1}-\ln Y_{n}}{X_{n+1}-X_{n}}\\
+&=\frac{\ln \frac{Y_{n+1}}{Y_{n}}}{X_{n+1}-X_{n}}=  \frac{\ln (1+\frac{Y_{n+1}-Y_{n}}{Y_{n}})}{\Delta X}\\
 &= \frac{\ln (1+\Delta Y \\\% )}{\Delta X} \approx\frac{\Delta Y \\\% }{\Delta X} 
 \end{align}
 $$
@@ -100,9 +100,9 @@ $$
 
 $$
 \begin{aligned}
-\lim_{a\to\infty}\log\left(\frac{1+aY(1)}{1+aY(0)}\right)=\begin{cases}\log\left(\frac{Y(1)}{Y(0)}\right)&\text{if }Y(1)>0,Y(0)>0\\\\
-0&\text{if }Y(1)=0,Y(0)=0\\\\ 
-\infty&\text{if }Y(1)>0,Y(0)=0\\\\
+\lim_{a\to\infty}\log\left(\frac{1+aY(1)}{1+aY(0)}\right)=\begin{cases}\log\left(\frac{Y(1)}{Y(0)}\right)&\text{if }Y(1)>0,Y(0)>0\\
+0&\text{if }Y(1)=0,Y(0)=0\\ 
+\infty&\text{if }Y(1)>0,Y(0)=0\\
 -\infty&\text{if }Y(1)=0,Y(0)>0
 \end{cases}
 \end{aligned}
@@ -146,8 +146,8 @@ $$
 
 $$
 \begin{aligned}
-ATT_{1000}^{int}& =E\{log(1000Y^{int}(1))-log(1000Y^{int}(0))\}  \\\\
-&=E\{log(1000)+logY^{int}(1))-log(1000)-logY^{int}(0))\} \\\\
+ATT_{1000}^{int}& =E\{log(1000Y^{int}(1))-log(1000Y^{int}(0))\}  \\
+&=E\{log(1000)+logY^{int}(1))-log(1000)-logY^{int}(0))\} \\
 &=E\{log(Y^{int}(1))-log(Y^{int}(0))\}=ATT^{int}
 \end{aligned}
 $$
@@ -159,8 +159,8 @@ $$
 $$
 \begin{aligned}
 ATT_{1000}^{ext} 
-& =E\{log(1000Y^{ext}(1))-log(1000Y^{ext}(0))\}  \\\\
-&=E\{log(1000)+logY^{ext}(1))-0\} \\\\
+& =E\{log(1000Y^{ext}(1))-log(1000Y^{ext}(0))\}  \\
+&=E\{log(1000)+logY^{ext}(1))-0\} \\
 &=ATT^{ext}+\color{red}{log(1000)}
 \end{aligned}
 $$
@@ -169,7 +169,7 @@ $$
 
 $$
 \begin{align}
-ATT&=P \times ATT^{ext}+(1-P)\times ATT^{int}\\\\
+ATT&=P \times ATT^{ext}+(1-P)\times ATT^{int}\\
 &=ATT+\color{blue}{P\times log(a)}
 \end{align}
 $$

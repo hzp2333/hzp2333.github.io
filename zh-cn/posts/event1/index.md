@@ -51,7 +51,7 @@
 以面板数据为例，特点是加入了**事件时间虚拟变量**  $D_{i, t-j}$ 。
 
 $$
-y_{ii}=\underbrace{\left(\sum\_{j\in\{-m,\ldots,0,\ldots,n\}}\gamma_{j}\cdot D_{i,t-j}\right)}\_{\text{事件时间虚拟变量}}+\underbrace{\alpha_{i}+\delta_{i}}\_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ii}}\_{\text{ 控制变量}}+\epsilon_{ii}.
+y_{ii}=\underbrace{\left(\sum_{j\in\{-m,\ldots,0,\ldots,n\}}\gamma_{j}\cdot D_{i,t-j}\right)}_{\text{事件时间虚拟变量}}+\underbrace{\alpha_{i}+\delta_{i}}_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ii}}_{\text{ 控制变量}}+\epsilon_{ii}.
 $$
 ### 数据结构分类
 

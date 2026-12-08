@@ -22,13 +22,13 @@
 The average estimate:
 
 $$
-y_{ij}=\beta X_i+\underbrace{\alpha_{i}+\delta_{i}}\_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ij}}\_{\text{ 控制变量}}+\epsilon_{ij}.
+y_{ij}=\beta X_i+\underbrace{\alpha_{i}+\delta_{i}}_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ij}}_{\text{ 控制变量}}+\epsilon_{ij}.
 $$
 
 After time-slicing:
 
 $$
-y_{ij}=\underbrace{\left(\sum\_{j\in\{-m,\ldots,0,\ldots,n\}}\gamma_{j}\cdot D_{i,t-j}\right)}\_{\text{事件时间虚拟变量}}+\underbrace{\alpha_{i}+\delta_{i}}\_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ij}}\_{\text{ 控制变量}}+\epsilon_{ij}.
+y_{ij}=\underbrace{\left(\sum_{j\in\{-m,\ldots,0,\ldots,n\}}\gamma_{j}\cdot D_{i,t-j}\right)}_{\text{事件时间虚拟变量}}+\underbrace{\alpha_{i}+\delta_{i}}_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ij}}_{\text{ 控制变量}}+\epsilon_{ij}.
 $$
 
 **A parallel-trends test is just a special case of an event study.** Say there are two counties, A and B. County A implemented rural revitalization and B didn't, and then A got rich.

@@ -63,7 +63,7 @@ The paper focuses on three categories of outcomes:
 ### Estimation Strategy
 
 $$
-Y\_{ijct}=\alpha\_{j}+\alpha\_{ct}+\gamma Z\_{jt}^{\mathrm{post}}+X\_{ijct}^{\prime}\beta+\epsilon\_{ijct}
+Y_{ijct}=\alpha_{j}+\alpha_{ct}+\gamma Z_{jt}^{\mathrm{post}}+X_{ijct}^{\prime}\beta+\epsilon_{ijct}
 $$
 $$
 Y_{ijct}=\alpha_{j}+\alpha_{ct}+\sum_{k\in V}\gamma_{k}Z_{jt}^{k}+X_{ijct}^{\prime}\beta+\epsilon_{ijct}

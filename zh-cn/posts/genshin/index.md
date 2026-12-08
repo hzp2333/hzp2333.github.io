@@ -41,14 +41,14 @@ $$X_{总产出}=\frac{b}{3}+Y_{额外产出}$$
 ![二项分布离散分布列](/img/原神概率.zh-cn-20240523115047136.webp)
 
 $$
-\mathrm{E}\_{{双倍}}[X]=\mathrm{E}\_{{双倍}}[\frac{b}{3}+Y\_{额外}]=\frac{b}{3}+np=10\% \times\frac{2}{3}b+90\% \times\frac{1}{3}b
+\mathrm{E}_{{双倍}}[X]=\mathrm{E}_{{双倍}}[\frac{b}{3}+Y_{额外}]=\frac{b}{3}+np=10\% \times\frac{2}{3}b+90\% \times\frac{1}{3}b
 $$
 所以投入 a 材料，等价于投入 $\dfrac{b}{3}$ 材料，10%双倍天赋的数学期望 $E_{\text{双倍}}(\dfrac{b}{3})=\dfrac{11 b}{30} $ 。
 
 **2、方差**
 
 $$
-\mathrm{Var}[X]=\mathrm{Var}[\frac{b}{3}+Y\_{额外产出}]=\mathrm{Var}[Y\_{额外产出}]
+\mathrm{Var}[X]=\mathrm{Var}[\frac{b}{3}+Y_{额外产出}]=\mathrm{Var}[Y_{额外产出}]
 $$
 
 $$
@@ -129,11 +129,27 @@ $$
 变形加入**条件期望**，变形可以得到两个式子 $\mathrm{E}(X|Y)$。
 
 $$
-\mathrm{Var}[\mathrm{E}(X|Y)]=\mathrm{E}\left\\{\left[\mathrm{E}(X|Y)\right]^{2}\right\\}-\left\\{\mathrm{E}\left[\mathrm{E}(X|Y)\right]\right\\}^{2}=\mathrm{E}\left\\{\left[\mathrm{E}(X|Y)\right]^{2}\right\\}-\left[\mathrm{E}(X)\right]^{2}
+\begin{aligned}
+\mathrm{Var}[\mathrm{E}(X\mid Y)]
+&=\mathrm{E}\left\{\left[\mathrm{E}(X\mid Y)\right]^2\right\}\\
+&\quad-\left\{\mathrm{E}\left[\mathrm{E}(X\mid Y)\right]\right\}^2\\
+&=\mathrm{E}\left\{\left[\mathrm{E}(X\mid Y)\right]^2\right\}
+-\left[\mathrm{E}(X)\right]^2
+\end{aligned}
 $$
 
 $$
-\mathrm{E}[\mathrm{Var}(X|Y)]=\mathrm{E}\left\\{\mathrm{E}(X^{2}|Y)-[\mathrm{E}(X|Y)]^{2}\right\\}=\mathrm{E}(X^2)-\mathrm{E}\left\\{\left[\mathrm{E}(X|Y)\right]^2\right\\}
+\begin{aligned}
+\mathrm{E}[\mathrm{Var}(X\mid Y)]
+&=\mathrm{E}\left\{
+\mathrm{E}(X^2\mid Y)
+-[\mathrm{E}(X\mid Y)]^2
+\right\}\\
+&=\mathrm{E}(X^2)
+-\mathrm{E}\left\{
+[\mathrm{E}(X\mid Y)]^2
+\right\}
+\end{aligned}
 $$
 
 上面两个式子相加得到方差分解公式：
@@ -174,7 +190,7 @@ $$
 又设置之后递归融合$ l $次
 
 $$
-\begin{aligned} &\mathrm{E}\left[a_k a_\ell\right]=\mathrm{E}\left[\mathrm{E}\left[a_k a_\ell \mid a_\ell\right]\right]\\\\ &=\mathrm{E}\left[a_\ell \mathrm{E}\left[a_k \mid a_\ell\right]\right]\\\\ &=\frac{1}{12^{k-\ell}}\mathrm{E}\left[a_\ell^2\right]\\\\ &=\frac{9a_0^2l+a_0^2}{12^{k+\ell}} \end{aligned}
+\begin{aligned} &\mathrm{E}\left[a_k a_\ell\right]=\mathrm{E}\left[\mathrm{E}\left[a_k a_\ell \mid a_\ell\right]\right]\\ &=\mathrm{E}\left[a_\ell \mathrm{E}\left[a_k \mid a_\ell\right]\right]\\ &=\frac{1}{12^{k-\ell}}\mathrm{E}\left[a_\ell^2\right]\\ &=\frac{9a_0^2l+a_0^2}{12^{k+\ell}} \end{aligned}
 $$
 这是为了计算协方差：
 
@@ -199,7 +215,7 @@ $$
 > 以下部分是 GPT 展开的，我能感觉到问题出现在方差累加那部分，不可能出现无法消除的一个1的单独项，这样就无法收敛了.
 
 $$
-\begin{align*} \text{Var}[X_n] &= \frac{1}{9} \Bigg( \frac{9}{143} a_0 \left[ (n+1) - \frac{144}{143} \left( 1 - \frac{1}{144^{n+1}} \right) \right] \\\\&\quad + 2 \cdot \frac{9a_0^2}{11} \sum_{\ell=0}^{n-1} \frac{\ell}{12^{2\ell}} \left( 1 - \frac{1}{12^{n-\ell}} \right) \Bigg) \end{align*}
+\begin{align*} \text{Var}[X_n] &= \frac{1}{9} \Bigg( \frac{9}{143} a_0 \left[ (n+1) - \frac{144}{143} \left( 1 - \frac{1}{144^{n+1}} \right) \right] \\ &\quad + 2 \cdot \frac{9a_0^2}{11} \sum_{\ell=0}^{n-1} \frac{\ell}{12^{2\ell}} \left( 1 - \frac{1}{12^{n-\ell}} \right) \Bigg) \end{align*}
 $$接下来让n趋于极限。
 
 按照代码图，目测估计下极限应该是 0.009b 附近，也就是 0.027a 附近。

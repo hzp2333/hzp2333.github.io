@@ -22,13 +22,13 @@
 平均估计：
 
 $$
-y_{ij}=\beta X_i+\underbrace{\alpha_{i}+\delta_{i}}\_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ij}}\_{\text{ 控制变量}}+\epsilon_{ij}.
+y_{ij}=\beta X_i+\underbrace{\alpha_{i}+\delta_{i}}_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ij}}_{\text{ 控制变量}}+\epsilon_{ij}.
 $$
 
 时间切片以后：
 
 $$
-y_{ij}=\underbrace{\left(\sum\_{j\in\{-m,\ldots,0,\ldots,n\}}\gamma_{j}\cdot D_{i,t-j}\right)}\_{\text{事件时间虚拟变量}}+\underbrace{\alpha_{i}+\delta_{i}}\_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ij}}\_{\text{ 控制变量}}+\epsilon_{ij}.
+y_{ij}=\underbrace{\left(\sum_{j\in\{-m,\ldots,0,\ldots,n\}}\gamma_{j}\cdot D_{i,t-j}\right)}_{\text{事件时间虚拟变量}}+\underbrace{\alpha_{i}+\delta_{i}}_{\text{面板固定效应}}+\underbrace{\beta\cdot X_{ij}}_{\text{ 控制变量}}+\epsilon_{ij}.
 $$
 
 **平行趋势检验只是事件研究法的特例**。比如 A、B 两个县城，A 县城实施了乡村振兴，B 没有，然后 A 富起来了。

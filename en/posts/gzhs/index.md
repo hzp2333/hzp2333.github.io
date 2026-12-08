@@ -55,7 +55,7 @@ $$
 $C^{\prime}(Q)$ can be written as marginal cost $MC$, while defining price-demand elasticity $\varepsilon\equiv\frac{dQ}{dP}\cdot\frac{P}{Q}$.
 
 $$
-\begin{aligned}\frac{d\pi}{dP}&=Q+P\cdot\left(\varepsilon\frac{Q}{P}\right)-MC\cdot\left(\varepsilon\frac{Q}{P}\right)\\\\&=Q+\varepsilon Q-\varepsilon Q\cdot\frac{MC}{P}\\\\&=Q\left(1+\varepsilon-\varepsilon\frac{MC}{P}\right).\end{aligned}
+\begin{aligned}\frac{d\pi}{dP}&=Q+P\cdot\left(\varepsilon\frac{Q}{P}\right)-MC\cdot\left(\varepsilon\frac{Q}{P}\right)\\ &=Q+\varepsilon Q-\varepsilon Q\cdot\frac{MC}{P}\\ &=Q\left(1+\varepsilon-\varepsilon\frac{MC}{P}\right).\end{aligned}
 $$
 The first-order condition is the famous:
 
@@ -115,8 +115,8 @@ Assuming fixed costs,
 
 $$
 \begin{aligned}
-MR&=\frac{d(PD-C)}{dD}\\\\
-&=P+D\frac{dP}{dD}\\\\
+MR&=\frac{d(PD-C)}{dD}\\
+&=P+D\frac{dP}{dD}\\
 &=P+D(\frac{1-F_D}{F_p})
 \end{aligned}
 $$

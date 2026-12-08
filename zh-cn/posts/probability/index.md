@@ -42,7 +42,7 @@ $$
 于是得到不等式限制：
 
 $$
-\begin{cases} 0<a-x-y<x+y\\\\ 0<x<a-x-y\\\\ 0<y<x+(a-x-y) \end{cases} \stackrel{简化}{\longrightarrow}  \begin{cases} \frac{a}{2}<x+y<a\\\\ 0<x<\frac{a}{2}\\\\ 0<y<\frac{a}{2} \end{cases}
+\begin{cases} 0<a-x-y<x+y\\ 0<x<a-x-y\\ 0<y<x+(a-x-y) \end{cases} \stackrel{简化}{\longrightarrow}  \begin{cases} \frac{a}{2}<x+y<a\\ 0<x<\frac{a}{2}\\ 0<y<\frac{a}{2} \end{cases}
 $$
 
 此时用 $x,y$ 建立坐标系看面积（线性规划那味儿）
@@ -70,7 +70,7 @@ $$
 同时得到参数的限制条件
 
 $$
-\begin{cases}  0 \le x \le d/2\\\\ 0 \le \alpha \le \pi \end{cases}
+\begin{cases}  0 \le x \le d/2\\ 0 \le \alpha \le \pi \end{cases}
 $$
 
 通过两个参数建立坐标系。
@@ -80,7 +80,7 @@ $$
 然后通过微积分求得阴影部分的面积，除以矩形面积就是对对应概率。
 
 $$
-P (A) = \frac{S_A}{S_\Omega}     = \frac{\int_0^\pi \frac{l}{2} \\!sin \alpha \, \mathrm{d} \alpha}{\frac{d}{2} \pi}     = \frac{2l}{d\pi}\\\\
+P (A) = \frac{S_A}{S_\Omega}     = \frac{\int_0^\pi \frac{l}{2} \\!sin \alpha \, \mathrm{d} \alpha}{\frac{d}{2} \pi}     = \frac{2l}{d\pi}\\
 $$
 
 当 $2l=d$ 时，$P (A) =\frac{1}{\pi}$。
@@ -111,11 +111,11 @@ $$
 ### 1、引入：条件概率
 
 $$
-P(A|B)=\frac{P(AB)}{P(B)}\stackrel{乘法公式}{\longrightarrow}  P(AB) = P(B) P(A|B)\\\\
+P(A|B)=\frac{P(AB)}{P(B)}\stackrel{乘法公式}{\longrightarrow}  P(AB) = P(B) P(A|B)\\
 $$
 
 $$
-全概率公式： P(A) = \sum_{i=1}^n P(B_i) P(A | B_i)\\\\
+全概率公式： P(A) = \sum_{i=1}^n P(B_i) P(A | B_i)\\
 $$
 
 $$
@@ -183,7 +183,7 @@ $$
 i = 1,2,\dotsc,n
 $$
 
-在贝叶斯公式中, 如果称 $ P (B_i)$ 为 $B_i$ 的 **先验概率** ,称为$P (B_i |A) $ 为 $B_i$ 的 **后验概率** , 则贝叶斯公式是专门用于计算后验概率的, 也就是通过 $A$ 的发生这个新信息, 来对 $B\_i$ 的概率作出的修正。
+在贝叶斯公式中, 如果称 $ P (B_i)$ 为 $B_i$ 的 **先验概率** ,称为$P (B_i |A) $ 为 $B_i$ 的 **后验概率** , 则贝叶斯公式是专门用于计算后验概率的, 也就是通过 $A$ 的发生这个新信息, 来对 $B_i$ 的概率作出的修正。
 
 > 例如在“狼来了”的故事中，村民对小男孩的有个初始信任度，但在小男孩反复的欺骗下，信任度不断降低，导致后面说真话也不相信小男孩了。
 
@@ -196,7 +196,7 @@ $$
 先带入村民视角的条件概率，同时假设初始值
 
 $$
-\begin{cases} 小孩可信的同时说谎：P(A|B)=0.1\\\\ 小孩不可信的同时说谎：P(A|\overline{B})=0.5 \end{cases}\\
+\begin{cases} 小孩可信的同时说谎：P(A|B)=0.1\\ 小孩不可信的同时说谎：P(A|\overline{B})=0.5 \end{cases}\\
 $$
 
  当小孩说谎后，村民会重新评估对小孩的信任度，所以此时前提是小孩撒过谎，信任表示为 $P(B|A)$。
@@ -205,7 +205,7 @@ $$
 
 $$
 \begin{align*}  
-P(B|A) & = \frac{P(B)P(A|B)}{P(B)P(A|B) + P(\bar B)P(A|\bar B) } \\\\   
+P(B|A) & = \frac{P(B)P(A|B)}{P(B)P(A|B) + P(\bar B)P(A|\bar B) } \\   
 & = \frac{0.8\times0.1}{0.8\times0.1 + 0.2\times0.5} = 0.444 
 \end{align*}
 $$
@@ -214,11 +214,11 @@ $$
 
 $$
 先验概率 
-\begin{cases} P(B)=0.8\\\\ 
+\begin{cases} P(B)=0.8\\ 
 P(\overline{B})=0.2 
 \end{cases} 
 \stackrel{欺骗一次}{\longrightarrow}后验概率 
-\begin{cases} P(B|A)=0.444\\\\ 
+\begin{cases} P(B|A)=0.444\\ 
 P(\overline{B}|A)=0.556 
 \end{cases}
 $$

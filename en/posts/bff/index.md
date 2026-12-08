@@ -41,7 +41,7 @@ When learning about derivatives, we used the concept of approximation to find li
 $$
 \lim_{\Delta x \rightarrow 0} \frac{f(x + \Delta x) - f(x)}{\Delta x}
 $$
-Here, we use a similar approach. Assume the optimal function is $y^\*$, and represent a class of functions near it as $y^* + \varepsilon P(t)$.
+Here, we use a similar approach. Assume the optimal function is $y^*$, and represent a class of functions near it as $y^* + \varepsilon P(t)$.
 
 > Note that $P(0) = P(T) = 0$
 
@@ -49,7 +49,7 @@ Here, we use a similar approach. Assume the optimal function is $y^\*$, and repr
 
 Thus, we obtain the following expression in terms of $\varepsilon$:
 $$
-V(\varepsilon) = \int\_0^T F\left[t, \underbrace{y^\*(t) + \varepsilon p(t)}\_{y(t)}, \underbrace{y^\*(t) + \varepsilon p'(t)}_{y'(t)}\right] dt
+V(\varepsilon) = \int_0^T F\left[t, \underbrace{y^*(t) + \varepsilon p(t)}_{y(t)}, \underbrace{y^*(t) + \varepsilon p'(t)}_{y'(t)}\right] dt
 $$
 The first-order condition for the extremum is $\frac{dV}{d\varepsilon} = 0$.
 
@@ -60,8 +60,8 @@ $$
 {{< /admonition >}}
 $$
 \begin{aligned}
-\frac{dV}{d\varepsilon} &= \int_0^T \frac{\partial F}{\partial \varepsilon} dt = \int_0^T \left( \frac{\partial F}{\partial y} \frac{dy}{d\varepsilon} + \frac{\partial F}{\partial y'} \frac{dy'}{d\varepsilon} \right) dt \\\\
-&= \int_0^T \left[ F_y p(t) + F_{y'} p'(t) \right] dt \\\\
+\frac{dV}{d\varepsilon} &= \int_0^T \frac{\partial F}{\partial \varepsilon} dt = \int_0^T \left( \frac{\partial F}{\partial y} \frac{dy}{d\varepsilon} + \frac{\partial F}{\partial y'} \frac{dy'}{d\varepsilon} \right) dt \\
+&= \int_0^T \left[ F_y p(t) + F_{y'} p'(t) \right] dt \\
 &= \int_0^T F_y p(t) dt + \color{red}{\int_0^T F_{y'} p'(t) dt} = 0
 \end{aligned}
 $$
@@ -73,14 +73,14 @@ Similarly, $\frac{dy'}{d\varepsilon} = P'(t)$
 
 {{< /admonition >}}
 
-Next, we transform the $\color{red}{\text{red part}}$ using integration by parts $\int\_{t=a}^{t=b} v du = vu \big|\_{t=a}^{t=b} - \int\_{t=a}^{t=b} u dv$ (where $u = u(t)$, $v = v(t)$):
+Next, we transform the $\color{red}{\text{red part}}$ using integration by parts $\int_{t=a}^{t=b} v du = vu \big|_{t=a}^{t=b} - \int_{t=a}^{t=b} u dv$ (where $u = u(t)$, $v = v(t)$):
 
 $$
 \begin{align}
-& \color{red}{\int_0^T F\_{y'} p'(t) dt} \\\\
-&= \left[ F\_{y'} p(t) \right]_0^T - \int\_0^T p(t) \frac{d}{dt} F\_{y'} dt \\\\
-&= -\int\_0^T p(t) \frac{d}{dt} F\_{y'} dt \\\\
-& (\text{Because } P(0) = P(T) = 0\\\\
+& \color{red}{\int_0^T F_{y'} p'(t) dt} \\
+&= \left[ F_{y'} p(t) \right]_0^T - \int_0^T p(t) \frac{d}{dt} F_{y'} dt \\
+&= -\int_0^T p(t) \frac{d}{dt} F_{y'} dt \\
+& (\text{Because } P(0) = P(T) = 0\\
 & \text{ see the image of the perturbation function } P(t))
 \end{align}
 $$
@@ -99,7 +99,7 @@ $$
 When the equation constraint only involves three variables, i.e., $F(t, y, y')$, it can be expanded as:
 $$
 \begin{aligned}
-\frac{dF_{y'}}{dt} &= \frac{\partial F_{y'}}{\partial t} + \frac{\partial F_{y'}}{\partial y} \frac{dy}{dt} + \frac{\partial F_{y'}}{\partial y'} \frac{dy'}{dt} \\\\
+\frac{dF_{y'}}{dt} &= \frac{\partial F_{y'}}{\partial t} + \frac{\partial F_{y'}}{\partial y} \frac{dy}{dt} + \frac{\partial F_{y'}}{\partial y'} \frac{dy'}{dt} \\
 &= F_{ty'} + F_{yy'} y'(t) + F_{y'y'} y''(t)
 \end{aligned}
 $$
@@ -261,9 +261,9 @@ $$
 Solving this implicit function requires some clever manipulation. Multiply both sides by $P'$ and then rearrange:
 $$
 \begin{aligned}
-& \frac{d}{dt} (P' F_{P'} - F) \\\\
-& = \frac{d}{dt} (P' F_{P'}) - \frac{d}{dt} F(P, P') \\\\
-& = F_{P'} P'' + P' \left( F_{PP'} P' + F_{P'P'} P'' \right) - \left( F_P P' + F_{P'} P'' \right) \\\\
+& \frac{d}{dt} (P' F_{P'} - F) \\
+& = \frac{d}{dt} (P' F_{P'}) - \frac{d}{dt} F(P, P') \\
+& = F_{P'} P'' + P' \left( F_{PP'} P' + F_{P'P'} P'' \right) - \left( F_P P' + F_{P'} P'' \right) \\
 & = P' \color{red}{\left( F_{P'P'} P'' + F_{PP'} P' - F_P \right)}
 \end{aligned}
 $$

@@ -159,7 +159,7 @@ Connect "%value%" to "Table to Excel", choosing Input table.
 
 ![Table to Excel](/img/arcGIS.zh-cn-20240925120016912.webp)
 
-Double-click `%value%\_TableToExcel.xls`, choose the folder for the save path, and set the filename to `%value%\_TableToExcel.xls`.
+Double-click `%value%_TableToExcel.xls`, choose the folder for the save path, and set the filename to `%value%_TableToExcel.xls`.
 
 ![The path folder](/img/arcGIS.zh-cn-20240925120246941.webp)
 

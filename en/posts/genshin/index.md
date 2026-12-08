@@ -41,14 +41,14 @@ As in Table 1:
 ![Binomial discrete distribution](/img/原神概率.zh-cn-20240523115047136.webp)
 
 $$
-\mathrm{E}\_{{双倍}}[X]=\mathrm{E}\_{{双倍}}[\frac{b}{3}+Y\_{额外}]=\frac{b}{3}+np=10\% \times\frac{2}{3}b+90\% \times\frac{1}{3}b
+\mathrm{E}_{{双倍}}[X]=\mathrm{E}_{{双倍}}[\frac{b}{3}+Y_{额外}]=\frac{b}{3}+np=10\% \times\frac{2}{3}b+90\% \times\frac{1}{3}b
 $$
 So investing a materials is equivalent to investing $\dfrac{b}{3}$ material, and the expectation of the 10% double talent is $E_{\text{双倍}}(\dfrac{b}{3})=\dfrac{11 b}{30} $ .
 
 **2. Variance**
 
 $$
-\mathrm{Var}[X]=\mathrm{Var}[\frac{b}{3}+Y\_{额外产出}]=\mathrm{Var}[Y\_{额外产出}]
+\mathrm{Var}[X]=\mathrm{Var}[\frac{b}{3}+Y_{额外产出}]=\mathrm{Var}[Y_{额外产出}]
 $$
 
 $$
@@ -129,11 +129,11 @@ $$
 Rearranging and adding **conditional expectation**, we can get two expressions involving $\mathrm{E}(X|Y)$.
 
 $$
-\mathrm{Var}[\mathrm{E}(X|Y)]=\mathrm{E}\left\\{\left[\mathrm{E}(X|Y)\right]^{2}\right\\}-\left\\{\mathrm{E}\left[\mathrm{E}(X|Y)\right]\right\\}^{2}=\mathrm{E}\left\\{\left[\mathrm{E}(X|Y)\right]^{2}\right\\}-\left[\mathrm{E}(X)\right]^{2}
+\mathrm{Var}[\mathrm{E}(X|Y)]=\mathrm{E}\left\{\left[\mathrm{E}(X|Y)\right]^{2}\right\}-\left\{\mathrm{E}\left[\mathrm{E}(X|Y)\right]\right\}^{2}=\mathrm{E}\left\{\left[\mathrm{E}(X|Y)\right]^{2}\right\}-\left[\mathrm{E}(X)\right]^{2}
 $$
 
 $$
-\mathrm{E}[\mathrm{Var}(X|Y)]=\mathrm{E}\left\\{\mathrm{E}(X^{2}|Y)-[\mathrm{E}(X|Y)]^{2}\right\\}=\mathrm{E}(X^2)-\mathrm{E}\left\\{\left[\mathrm{E}(X|Y)\right]^2\right\\}
+\mathrm{E}[\mathrm{Var}(X|Y)]=\mathrm{E}\left\{\mathrm{E}(X^{2}|Y)-[\mathrm{E}(X|Y)]^{2}\right\}=\mathrm{E}(X^2)-\mathrm{E}\left\{\left[\mathrm{E}(X|Y)\right]^2\right\}
 $$
 
 Adding the two expressions above gives the variance decomposition formula:
@@ -174,7 +174,7 @@ $$
 Then we set the subsequent recursion to fuse $l$ times
 
 $$
-\begin{aligned} &\mathrm{E}\left[a_k a_\ell\right]=\mathrm{E}\left[\mathrm{E}\left[a_k a_\ell \mid a_\ell\right]\right]\\\\ &=\mathrm{E}\left[a_\ell \mathrm{E}\left[a_k \mid a_\ell\right]\right]\\\\ &=\frac{1}{12^{k-\ell}}\mathrm{E}\left[a_\ell^2\right]\\\\ &=\frac{9a_0^2l+a_0^2}{12^{k+\ell}} \end{aligned}
+\begin{aligned} &\mathrm{E}\left[a_k a_\ell\right]=\mathrm{E}\left[\mathrm{E}\left[a_k a_\ell \mid a_\ell\right]\right]\\ &=\mathrm{E}\left[a_\ell \mathrm{E}\left[a_k \mid a_\ell\right]\right]\\ &=\frac{1}{12^{k-\ell}}\mathrm{E}\left[a_\ell^2\right]\\ &=\frac{9a_0^2l+a_0^2}{12^{k+\ell}} \end{aligned}
 $$
 This is to compute the covariance:
 
@@ -199,7 +199,7 @@ Substituting gives:
 > The part below was expanded by GPT; I can sense that the problem lies in the variance accumulation part — there can't be a standalone 1 term that can't be canceled out, because then it wouldn't converge.
 
 $$
-\begin{align*} \text{Var}[X_n] &= \frac{1}{9} \Bigg( \frac{9}{143} a_0 \left[ (n+1) - \frac{144}{143} \left( 1 - \frac{1}{144^{n+1}} \right) \right] \\\\&\quad + 2 \cdot \frac{9a_0^2}{11} \sum_{\ell=0}^{n-1} \frac{\ell}{12^{2\ell}} \left( 1 - \frac{1}{12^{n-\ell}} \right) \Bigg) \end{align*}
+\begin{align*} \text{Var}[X_n] &= \frac{1}{9} \Bigg( \frac{9}{143} a_0 \left[ (n+1) - \frac{144}{143} \left( 1 - \frac{1}{144^{n+1}} \right) \right] \\ &\quad + 2 \cdot \frac{9a_0^2}{11} \sum_{\ell=0}^{n-1} \frac{\ell}{12^{2\ell}} \left( 1 - \frac{1}{12^{n-\ell}} \right) \Bigg) \end{align*}
 $$Next, let n tend to the limit.
 
 Based on the code plot, eyeballing it, the limit should be around 0.009b, i.e. around 0.027a.

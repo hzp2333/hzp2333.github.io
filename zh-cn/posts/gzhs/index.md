@@ -58,7 +58,7 @@ $$
 $C^{\prime}(Q)$ 可以写成边际成本 $MC$，同时定义价格需求弹性 $\varepsilon\equiv\frac{dQ}{dP}\cdot\frac{P}{Q}$。
 
 $$
-\begin{aligned}\frac{d\pi}{dP}&=Q+P\cdot\left(\varepsilon\frac{Q}{P}\right)-MC\cdot\left(\varepsilon\frac{Q}{P}\right)\\\\&=Q+\varepsilon Q-\varepsilon Q\cdot\frac{MC}{P}\\\\&=Q\left(1+\varepsilon-\varepsilon\frac{MC}{P}\right).\end{aligned}
+\begin{aligned}\frac{d\pi}{dP}&=Q+P\cdot\left(\varepsilon\frac{Q}{P}\right)-MC\cdot\left(\varepsilon\frac{Q}{P}\right)\\ &=Q+\varepsilon Q-\varepsilon Q\cdot\frac{MC}{P}\\ &=Q\left(1+\varepsilon-\varepsilon\frac{MC}{P}\right).\end{aligned}
 $$
 
 一阶条件就是著名的：
@@ -128,8 +128,8 @@ $$
 
 $$
 \begin{aligned}
-MR&=\frac{d(PD-C)}{dD}\\\\
-&=P+D\frac{dP}{dD}\\\\
+MR&=\frac{d(PD-C)}{dD}\\
+&=P+D\frac{dP}{dD}\\
 &=P+D(\frac{1-F_D}{F_p})
 \end{aligned}
 $$
@@ -147,7 +147,7 @@ $$
 因此，开始阶段 MR 曲线在需求曲线下方。
 {{< /admonition >}}
 
-此时就是现实中的**多重均衡**！例如定价在 $p^\*$。
+此时就是现实中的**多重均衡**！例如定价在 $p^*$。
 
 - 如果产品一炮而红，口碑出圈，那么市场需求就会叠加到 $D_g^*$ 水平。
 - 如果产品其实无人问津，实际的需求就在 $D_b^*$ 水平。

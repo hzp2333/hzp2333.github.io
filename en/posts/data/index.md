@@ -186,7 +186,7 @@ Simultaneous selection is ctrl+multiple clicks. If you need to select a dozen sc
 To select a middle range, click one variable, then shift+click another variable, and it selects the middle range.
 
 > For example, you can first right-click, select all, then ctrl+click to remove the variables you don't want;  
-> For example, to check the completeness of specific data, name them "x\_i" first during processing, then filter for those named x and select all.
+> For example, to check the completeness of specific data, name them "x_i" first during processing, then filter for those named x and select all.
 
 ![Before python has this kind of window, I won't consider running regressions superior to stata](/img/一份经济微观数据库的数据清洗快速指南.zh-cn-20240523112901832.webp)
 

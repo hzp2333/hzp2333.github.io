@@ -73,7 +73,7 @@ $$
 Data\begin{cases} 
  One-dimensional\begin{cases}Time series: time\newline 
  Cross-sectional data: space \end{cases}\newline 
- Two-dimensional (panel data): time + space\newline 
+_wo-dimensional (panel data): time + space\newline 
  High-dimensional: more dimensions 
  \end{cases}\newline
 $$
@@ -104,16 +104,16 @@ Here, we introduce $\boxed{control variables}$. Note! This is my personal perspe
 
 With **panel data**, our equation becomes **two-dimensional**, with object/space coding i and time coding t. The ordinary regression equation OLS becomes:
 $$
-Y\_{\color{red}{it}}=\alpha X\_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+u\_{\_{\color{red}{it}}}
+Y_{\color{red}{it}}=\alpha X_{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+u_{_{\color{red}{it}}}
 $$
 To further **decompose the economic interpretation of residuals across time and space/object dimensions**, we continue to decompose:
 $$
-Y\_{\color{red}{it}}=\alpha X \_{_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime }
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime }
 $$
 Thus, the equation becomes:
 
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime }
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime }
 $$
 First, let's analyze their **economic meaning—variables**:
 
@@ -126,7 +126,7 @@ $\boxed{u_{\color{red}{it}}^{\prime }}:$ The deviation between the actual value 
 Next, let's analyze their **mathematical meaning—intercepts**:
 
 $$
-Y\_{\color{red}{it}}=\alpha X\_{\_{\color{red}{it}}}+\beta D\_{\_{\color{red}{it}}}+(\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime })
+Y_{\color{red}{it}}=\alpha X_{_{\color{red}{it}}}+\beta D_{_{\color{red}{it}}}+(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime })
 $$
 Clearly, $(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime })$ as a constant is the **intercept** in the linear equation structure!
 
@@ -135,7 +135,7 @@ Finally, let's analyze their **statistical meaning—residuals**:
 Whether there are different intercepts is closely related to the distribution of residuals, heteroscedasticity, and correlation. Fixed effects, random effects, and pooled regressions differ in how they decompose residuals, determining whether our model can explain individual and time effects.
 
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+(\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime }) 
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime }) 
 \newline
 \xrightarrow{Decomposition} Explainable part + \color{blue}{Unexplainable part} (error)
 $$
@@ -148,18 +148,18 @@ Random effects have stricter assumptions, meaning higher data requirements, whic
 Through a brief introduction to economic, mathematical, and statistical meanings, we have different decomposition methods for panel data:
 
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+(\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime })
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime })
 $$
 ### 1. Pooled OLS
 
-$\boxed{Pooled OLS}$: When $Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+(\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime })=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+u$, even though we have many methods, such as grouping by year or by individual, we still treat each as a unique data point and pool them together for regression. This can be seen as all data points sharing a single intercept.
+$\boxed{Pooled OLS}$: When $Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime })=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+u$, even though we have many methods, such as grouping by year or by individual, we still treat each as a unique data point and pool them together for regression. This can be seen as all data points sharing a single intercept.
 
 Here, we **assume** no individual effects: $\lambda_{\color{red}{i}}=0$.
 
-We also **assume** that the remaining residuals are uncorrelated with explanatory and control variables: $Cov（u|M\_{\_{\color{red}{it}}}, X\_{\_{\color{red}{it}}}） =0$, and the residuals follow a normal distribution.
+We also **assume** that the remaining residuals are uncorrelated with explanatory and control variables: $Cov（u|M_{_{\color{red}{it}}}, X_{_{\color{red}{it}}}） =0$, and the residuals follow a normal distribution.
 
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+u
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+u
 $$
 Pooled OLS uses the least squares method to perform an overall regression on all points, with all data points sharing a single intercept u[^4]. Therefore, pooled OLS is also called "longitudinal cross-sectional regression" or "pooled cross-sectional regression."
 
@@ -173,13 +173,13 @@ Divided into individual fixed effects and time fixed effects (double fixed).
 
 **Individual Fixed Effects:**
 
-$\boxed{LSDV}:$ Pooled OLS treats all $\lambda\_{it}$ equally. Imagine observing the same person multiple times—pooled OLS treats each repeated observation as equally valuable. Fixed effects disagree, believing that individuals have certain traits, and repeated observations provide limited value. Therefore, we need to **generate dummy individual variables (n-1) to identify each individual and estimate each individual's effect separately**, known as the "Least Square Dummy Variable Model" (**LSDV**).
+$\boxed{LSDV}:$ Pooled OLS treats all $\lambda_{it}$ equally. Imagine observing the same person multiple times—pooled OLS treats each repeated observation as equally valuable. Fixed effects disagree, believing that individuals have certain traits, and repeated observations provide limited value. Therefore, we need to **generate dummy individual variables (n-1) to identify each individual and estimate each individual's effect separately**, known as the "Least Square Dummy Variable Model" (**LSDV**).
 
 > This generates many control variables, so $R^2$ is high.
 
 $$
 \begin{align}
- Y\_{\color{red}{it}}&=\alpha    X\_{\color{red}{it}}+\beta M\_{\_{\color{red}{it}}}+\alpha_{1}D_{1}+\alpha\_{2}D\_{2}+\cdots+\alpha\_{N}D\_{N}+u\_{\color{red}{it}}\newline 
+ Y_{\color{red}{it}}&=\alpha    X_{\color{red}{it}}+\beta M_{_{\color{red}{it}}}+\alpha_{1}D_{1}+\alpha_{2}D_{2}+\cdots+\alpha_{N}D_{N}+u_{\color{red}{it}}\newline 
  \end{align}
 $$
 ![](/img/计量数据的分组与测度（STATA版）.zh-cn-20240523103234293.webp)
@@ -195,25 +195,25 @@ Variance analysis of panel data. After setting `xtset id year`, `id` could be a 
 Here, within-group estimation is used, which is more effective than between-group estimation. The argument is from Wooldridge's econometrics textbook exercises and won't be expanded here.
 {{< /admonition >}}
 $$
-Y\_{\color{red}{it}}-\bar Y\_{\color{red}{i}}=\alpha (X \_{\_{\color{red}{it}}}-\bar X \_{\color{red}{i}})+\beta (M\_{\_{\color{red}{it}}}-\bar M \_{\color{red}{i}})+(u\_{\_{\color{red}{it}}}-\bar u \_{\color{red}{i}})
+Y_{\color{red}{it}}-\bar Y_{\color{red}{i}}=\alpha (X _{_{\color{red}{it}}}-\bar X _{\color{red}{i}})+\beta (M_{_{\color{red}{it}}}-\bar M _{\color{red}{i}})+(u_{_{\color{red}{it}}}-\bar u _{\color{red}{i}})
 $$
 This equation can also be understood as the lagged $\boxed{first-difference method}$.
 $$
-Y\_{\color{red}{it}}-\bar Y\_{\color{red}{i}}=Y_{\color{red}{i,t}}-Y\_{\color{red}{i,t-1}} \=\alpha (X \_{\_{\color{red}{it}}}-X \_{\color{red}{i,t-1}})+\beta (M\_{\_{\color{red}{it}}}- M \_{\color{red}{i,t-1}})+(u\_{\_{\color{red}{it}}}- u \_{\color{red}{i,t-1}})
+Y_{\color{red}{it}}-\bar Y_{\color{red}{i}}=Y_{\color{red}{i,t}}-Y_{\color{red}{i,t-1}} \=\alpha (X _{_{\color{red}{it}}}-X _{\color{red}{i,t-1}})+\beta (M_{_{\color{red}{it}}}- M _{\color{red}{i,t-1}})+(u_{_{\color{red}{it}}}- u _{\color{red}{i,t-1}})
 $$
 In summary, there are currently **three estimation equations for individual fixed effects**: **dummy variable least squares, within-group estimation, and first-difference**. Their estimates are largely consistent, with differences mainly in data assumptions. First-difference eliminates individual effects, so it cannot estimate effects that do not change over time. Dummy least squares (LSDV) requires that the constructed dummy variables be strictly exogenous, and too many dummy variables may exceed STATA's operational limits.
 $$
-\begin{cases} Y\_{\color{red}{it}}=\alpha   X\_{\color{red}{it}}+\beta M\_{\_{\color{red}{it}}}+\sum\_{1}^{N}{\alpha\_{j}D\_{j}}+u\_{\color{red}{it}}\newline 
-Y\_{\color{red}{it}}-\bar Y\_{\color{red}{i}}=\alpha (X \_{\_{\color{red}{it}}}-\bar X \_{\color{red}{i}})+\beta (M\_{\_{\color{red}{it}}}-\bar M \_{\color{red}{i}})+(u\_{\_{\color{red}{it}}}-\bar u \_{\color{red}{i}})\newline
-Y\_{\color{red}{i,t}}-Y\_{\color{red}{i,t-1}}  =\alpha (X \_{\_{\color{red}{it}}}-X \_{\color{red}{i,t-1}})+\beta (M\_{\_{\color{red}{it}}}- M \_{\color{red}{i,t-1}})+(u\_{\_{\color{red}{it}}}- u \_{\color{red}{i,t-1}})  
+\begin{cases} Y_{\color{red}{it}}=\alpha   X_{\color{red}{it}}+\beta M_{_{\color{red}{it}}}+\sum_{1}^{N}{\alpha_{j}D_{j}}+u_{\color{red}{it}}\newline 
+Y_{\color{red}{it}}-\bar Y_{\color{red}{i}}=\alpha (X _{_{\color{red}{it}}}-\bar X _{\color{red}{i}})+\beta (M_{_{\color{red}{it}}}-\bar M _{\color{red}{i}})+(u_{_{\color{red}{it}}}-\bar u _{\color{red}{i}})\newline
+Y_{\color{red}{i,t}}-Y_{\color{red}{i,t-1}}  =\alpha (X _{_{\color{red}{it}}}-X _{\color{red}{i,t-1}})+\beta (M_{_{\color{red}{it}}}- M _{\color{red}{i,t-1}})+(u_{_{\color{red}{it}}}- u _{\color{red}{i,t-1}})  
 \end{cases}
 $$
 The goal is to correctly estimate the coefficient $\alpha$ of the explained variable when individual effects are correlated with control variables, and the parameters $ \alpha $ in the above four estimation equations are the same:
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+\lambda\_{\color{red}{i}}+\color{blue}{(\gamma\_{\color{red}{t}}+u^{\prime })}\\
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+\lambda_{\color{red}{i}}+\color{blue}{(\gamma_{\color{red}{t}}+u^{\prime })}\\
 $$
 
-### \*Supplement: Frisch-Waugh-Lovell Theorem
+### *Supplement: Frisch-Waugh-Lovell Theorem
 
 > The lemma proving that dummy variable least squares and within-group estimation have the same coefficient $\alpha$ is the "**Frisch-Waugh-Lovell Theorem**."  
 > Here's a minimal example:  
@@ -362,8 +362,8 @@ Introduce interaction terms, with two estimation methods:
 
 $$
 \begin{cases} 
-Y=\beta\_1 X\_1+\beta\_2 X\_2+\beta\_3D+\beta\_4 DX\_1+u \newline
-Y=\beta\_1 X\_1+\beta\_2 X\_2+\beta\_3DX +u
+Y=\beta_1 X_1+\beta_2 X_2+\beta_3D+\beta_4 DX_1+u \newline
+Y=\beta_1 X_1+\beta_2 X_2+\beta_3DX +u
 \end{cases}
 $$
 {{< admonition tip "What's the difference between interaction terms and grouped regression?" false >}}

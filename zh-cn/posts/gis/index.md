@@ -159,7 +159,7 @@ Tif 属于栅格数据，插入-迭代器-栅格
 
 ![表转 Excel](/img/arcGIS.zh-cn-20240925120016912.webp)
 
-双击 `%值%\_TableToExcel.xls`，选择保存路径的文件夹，并且设置文件名为 `%值%\_TableToExcel.xls`。
+双击 `%值%_TableToExcel.xls`，选择保存路径的文件夹，并且设置文件名为 `%值%_TableToExcel.xls`。
 
 ![路径的文件夹](/img/arcGIS.zh-cn-20240925120246941.webp)
 

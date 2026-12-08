@@ -92,7 +92,7 @@ from gensim import corpora
 from gensim.models import LdaModel
 
 # 全局配置参数
-DOCS_GLOB = r'D:\\PyTorch_practice\\博客分析\\数据\\原始博客\\*.md'   # 文档路径通配符
+DOCS_GLOB = r'D:\\PyTorch_practice\\博客分析\\数据\\原始博客*.md'   # 文档路径通配符
 STOPWORDS_PATH = r'D:\\PyTorch_practice\\博客分析\\数据\\设置\\分词stop.txt'  # 可选停用词文件
 OUTPUT_DIR = r'D:\\PyTorch_practice\\博客分析\\数据\\结果输出\\'       # 统一输出文件夹
 NO_BELOW = 5  # 词频低于此值的词将被过滤

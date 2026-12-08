@@ -84,19 +84,19 @@
 
 $$
 \begin{aligned}y
-\_{igtr}^{SR}&= \alpha^{SR}+\beta\big(RURAL
-\_{g}^{SR}\times POST
-\_{t}^{SR}\big)\\\\&+ \gamma RURAL
-\_{g}^{SR}+\lambda_{t}^{SR}+\phi
-\_{r}^{SR}+\psi^{\prime}\mathbf{X}
-\_{igtr}^{SR}+\epsilon_{igtr}^{SR}
+_{igtr}^{SR}&= \alpha^{SR}+\beta\big(RURAL
+_{g}^{SR}\times POST
+_{t}^{SR}\big)\\ &+ \gamma RURAL
+_{g}^{SR}+\lambda_{t}^{SR}+\phi
+_{r}^{SR}+\psi^{\prime}\mathbf{X}
+_{igtr}^{SR}+\epsilon_{igtr}^{SR}
 \end{aligned}
 $$
 - 脚标：r 地区 g 农村城市组别 i 个体 t 年份 r 地方州。
 - $y_{igtr}^{SR}$: 短期效应。调查年份一年内生了孩子。
 - $RURAL_{g}^{SR}$：农村工人女性虚拟变量。
 - $POST_{t}^{SR}$：1991 年 7 月农村养老金政策改革虚拟变量。
-- $\mathbf{X}\_{igtr}^{SR}$：个体特征、工作特征、家庭特征和地区层面的控制变量。
+- $\mathbf{X}_{igtr}^{SR}$：个体特征、工作特征、家庭特征和地区层面的控制变量。
 - 效应：时间效应 $\lambda_{t}^{SR}$、个体效应 $\phi_{r}^{SR}$、稳健聚类到联邦州。
 
 养老金改革使得生育率短期下降；
@@ -108,11 +108,11 @@ $$
 
 一阶段：
 $$
-\begin{aligned}\ln(pensionwealth)\_{igtr}&= \sigma^{SR}+\theta\big(RURAL\_{g}^{SR}\times POST\_{t}^{SR}\big)\\\\&+\eta RURAL\_{g}^{SR}+\delta\_{t}^{SR}+\tau\_{r}^{SR}+\kappa^{\prime}\mathbf{X}\_{igtr}^{SR}+\mu\_{igtr}^{SR}\end{aligned}
+\begin{aligned}\ln(pensionwealth)_{igtr}&= \sigma^{SR}+\theta\big(RURAL_{g}^{SR}\times POST_{t}^{SR}\big)\\ &+\eta RURAL_{g}^{SR}+\delta_{t}^{SR}+\tau_{r}^{SR}+\kappa^{\prime}\mathbf{X}_{igtr}^{SR}+\mu_{igtr}^{SR}\end{aligned}
 $$
 二阶段：
 $$
-\begin{aligned}y\_{igtr}^{SR}&=\alpha^{SR}+\beta\ln\left(\widehat{pensionwealth}\right)\_{igrt}\\\\&+\gamma RURAL\_g^{SR}+\lambda\_t^{SR}+\phi\_r^{SR}+\psi^{\prime}\mathbf{X}\_{igtr}^{SR}+\epsilon\_{igtr}^{SR}\end{aligned}
+\begin{aligned}y_{igtr}^{SR}&=\alpha^{SR}+\beta\ln\left(\widehat{pensionwealth}\right)_{igrt}\\ &+\gamma RURAL_g^{SR}+\lambda_t^{SR}+\phi_r^{SR}+\psi^{\prime}\mathbf{X}_{igtr}^{SR}+\epsilon_{igtr}^{SR}\end{aligned}
 $$
 
 ##### 事件研究法
@@ -122,13 +122,13 @@ $$
 >简单来说，事件研究法可以看作双重差分法的动态处理效应，式子变化上，就是对政策变量 $POST_{t}^{SR}$ 进行时间切片，进一步展开为 $\sum YEAR_T^{LR}$。
 
 $$
-\begin{aligned}y\_{igtr}^{LR}&=\alpha^{LR}+\sum_{t=-16}^{23}\beta_t\big(RURAL\_g^{LR}\times YEAR_t^{LR}\big)\\\\&+\gamma RURAL_g^{LR}+\lambda\_t^{LR}+\phi\_r^{LR}+\psi^{\prime}\mathbf{X}\_{iglr}^{LR}+\epsilon\_{iglr}^{LR},\end{aligned}
+\begin{aligned}y_{igtr}^{LR}&=\alpha^{LR}+\sum_{t=-16}^{23}\beta_t\big(RURAL_g^{LR}\times YEAR_t^{LR}\big)\\ &+\gamma RURAL_g^{LR}+\lambda_t^{LR}+\phi_r^{LR}+\psi^{\prime}\mathbf{X}_{iglr}^{LR}+\epsilon_{iglr}^{LR},\end{aligned}
 $$
 - 脚标：r 地区 g 农村城市组别 i 个体 t 年份 r 地方州。
 - $y_{igtr}^{LR}$: 长期效应。45 岁时的孩子总数。
 - $RURAL_{g}^{LR}$：农村工人女性虚拟变量。
 - $YEAR_{t}^{LR}$：政策时间虚拟变量。
-- $\mathbf{X}\_{igtr}^{SR}$：教育年限、婚姻虚拟变量以及终身劳动力供给的控制变量。
+- $\mathbf{X}_{igtr}^{SR}$：教育年限、婚姻虚拟变量以及终身劳动力供给的控制变量。
 - 效应：队列效应 $\lambda_{t}^{LR}$、个体效应 $\phi_{r}^{LR}$、稳健聚类到联邦州。
 
 >双重差分部分 $\lambda_{t}$ 是调查数据年份时间虚拟变量，属于时间效应，代表数据调查时对应的科技水平、医疗水平、基础设施等随着时间变化的要素；

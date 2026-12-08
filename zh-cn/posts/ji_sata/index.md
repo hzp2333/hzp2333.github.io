@@ -107,16 +107,16 @@ $$
 
 有了**面板数据**后，我们的式子变成了**二维**，有了对象\\空间的编码 i 和时间的编码 t 。普通的回归方程 OLS 变为：
 $$
-Y\_{\color{red}{it}}=\alpha X\_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+u\_{\_{\color{red}{it}}}
+Y_{\color{red}{it}}=\alpha X_{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+u_{_{\color{red}{it}}}
 $$
 为了进一步**分解时间和空间/对象两个维度**的残差的经济解释，我们又继续分解
 $$
-Y\_{\color{red}{it}}=\alpha X \_{_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime }
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime }
 $$
 于是式子就变成了这样：
 
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime }
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime }
 $$
 首先我们来分析他们的**经济意义——变量**：
 
@@ -129,7 +129,7 @@ $\boxed{u_{\color{red}{it}}^{\prime }}:$ 现实值和估计值的偏差，在我
 然后我们来分析他们的**数学意义——截距**：
 
 $$
-Y\_{\color{red}{it}}=\alpha X\_{\_{\color{red}{it}}}+\beta D\_{\_{\color{red}{it}}}+(\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime })
+Y_{\color{red}{it}}=\alpha X_{_{\color{red}{it}}}+\beta D_{_{\color{red}{it}}}+(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime })
 $$
 显然，$(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime })$ 作为常数，在线性方程的结构中就是**截距**！
 
@@ -138,7 +138,7 @@ $$
 是否有不同的截距，这与残差的分布情况、异方差、相关性等方面密切相关。固定效应、随机效应、混合回归的一个区别是对残差的分解，我们认为我们的模型是否能解释个体效应、时间效应。
 
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+(\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime }) 
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime }) 
 \newline
 \xrightarrow{分解} 可解释部分+\color{blue}{不可解释部分}(误差)
 $$
@@ -151,18 +151,18 @@ $$
 通过经济意义、数学意义、统计意义的大致介绍，对于面板数据，我们有了不同的分解方法：
 
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+(\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime })
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime })
 $$
 ### 1、混合 OLS
 
-$\boxed{混合OLS}$ : 当 $Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+(\lambda\_{\color{red}{i}}+\gamma\_{\color{red}{t}}+u^{\prime })=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+u$ 时，也就是虽然我们有很多方法，比如可以按照年份分组、按照个体分组，但是还是把他们每个都看做独特的散点混合在一起进行回归，此时也就可以看做所有散点的拟合线共享一个截距。
+$\boxed{混合OLS}$ : 当 $Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+(\lambda_{\color{red}{i}}+\gamma_{\color{red}{t}}+u^{\prime })=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+u$ 时，也就是虽然我们有很多方法，比如可以按照年份分组、按照个体分组，但是还是把他们每个都看做独特的散点混合在一起进行回归，此时也就可以看做所有散点的拟合线共享一个截距。
 
 此时**假设**个体效应不存在：$\lambda_{\color{red}{i}}=0$ 。
 
-同时**假设**剩余残差与解释变量、控制变量都不相关：$Cov（u|M\_{\_{\color{red}{it}}},X\_{\_{\color{red}{it}}}） =0$，残差分布也满足正态分布。
+同时**假设**剩余残差与解释变量、控制变量都不相关：$Cov（u|M_{_{\color{red}{it}}},X_{_{\color{red}{it}}}） =0$，残差分布也满足正态分布。
 
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+u
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+u
 $$
 混合 OLS 就是用最小二乘法笼统地对所有点进行整体回归，所有散点的拟合线共享了一个截距 u[^4]。因此混合 OLS 也叫“长截面回归”或者“合并截面回归”。
 
@@ -176,13 +176,13 @@ $$
 
 **个体固定效应：**
 
-$\boxed{LSDV} :$ 混合 OLS 是对所有$\lambda\_{it}$一视同仁。想象一下，我们对同一个人观测多次，在混合 OLS 看来每次重复观测都有等同的价值。固定效应不这么认为，固定效应认为个体具有某种性质，重复观测获得的价值有限，所以我们需要**生成虚拟个体变量（n-1 个）加入回归不对每类个体进行标识，单独估计每一个个体的效应，**也就是“最小二乘变量模型（Least Square Dummy Variable Model）”（简称**LSDV**）。
+$\boxed{LSDV} :$ 混合 OLS 是对所有$\lambda_{it}$一视同仁。想象一下，我们对同一个人观测多次，在混合 OLS 看来每次重复观测都有等同的价值。固定效应不这么认为，固定效应认为个体具有某种性质，重复观测获得的价值有限，所以我们需要**生成虚拟个体变量（n-1 个）加入回归不对每类个体进行标识，单独估计每一个个体的效应，**也就是“最小二乘变量模型（Least Square Dummy Variable Model）”（简称**LSDV**）。
 
 > 会生成很多控制变量，所以 $R^2$ 很好。
 
 $$
 \begin{align}
- Y\_{\color{red}{it}}&=\alpha    X\_{\color{red}{it}}+\beta M\_{\_{\color{red}{it}}}+\alpha_{1}D_{1}+\alpha\_{2}D\_{2}+\cdots+\alpha\_{N}D\_{N}+u\_{\color{red}{it}}\newline 
+ Y_{\color{red}{it}}&=\alpha    X_{\color{red}{it}}+\beta M_{_{\color{red}{it}}}+\alpha_{1}D_{1}+\alpha_{2}D_{2}+\cdots+\alpha_{N}D_{N}+u_{\color{red}{it}}\newline 
  \end{align}
 $$
 ![](/img/计量数据的分组与测度（STATA版）.zh-cn-20240523103234293.webp)
@@ -198,25 +198,25 @@ $\boxed{组内估计}$，固定效应假定个体效应与解释变量相关，�
 这里采用的组内估计的方法，比组间估计更有效。论证过程为伍德里奇计量经济学课后题，这里不再展开。
 {{< /admonition >}}
 $$
-Y\_{\color{red}{it}}-\bar Y\_{\color{red}{i}}=\alpha (X \_{\_{\color{red}{it}}}-\bar X \_{\color{red}{i}})+\beta (M\_{\_{\color{red}{it}}}-\bar M \_{\color{red}{i}})+(u\_{\_{\color{red}{it}}}-\bar u \_{\color{red}{i}})
+Y_{\color{red}{it}}-\bar Y_{\color{red}{i}}=\alpha (X _{_{\color{red}{it}}}-\bar X _{\color{red}{i}})+\beta (M_{_{\color{red}{it}}}-\bar M _{\color{red}{i}})+(u_{_{\color{red}{it}}}-\bar u _{\color{red}{i}})
 $$
 这个式子也能理解成滞后的 $\boxed{一阶差分法}$ 。
 $$
-Y\_{\color{red}{it}}-\bar Y\_{\color{red}{i}}=Y_{\color{red}{i,t}}-Y\_{\color{red}{i,t-1}} \=\alpha (X \_{\_{\color{red}{it}}}-X \_{\color{red}{i,t-1}})+\beta (M\_{\_{\color{red}{it}}}- M \_{\color{red}{i,t-1}})+(u\_{\_{\color{red}{it}}}- u \_{\color{red}{i,t-1}})
+Y_{\color{red}{it}}-\bar Y_{\color{red}{i}}=Y_{\color{red}{i,t}}-Y_{\color{red}{i,t-1}} \=\alpha (X _{_{\color{red}{it}}}-X _{\color{red}{i,t-1}})+\beta (M_{_{\color{red}{it}}}- M _{\color{red}{i,t-1}})+(u_{_{\color{red}{it}}}- u _{\color{red}{i,t-1}})
 $$
 综上，目前**个体固定效应有了三种估计方程**：**虚拟变量最小二乘、组内估计、一阶差分**。它们的估计基本上是一致的，不同点主要体现在数据假设上。一阶差分消除了个体效应，所以无法估计不随时间变化的各种效应。虚拟最小二乘法（LSDV）则要求构造的虚拟变量必须是严格外生的，而且虚拟变量太多可能导致控制变量超出 stata 的运行限制。
 $$
-\begin{cases} Y\_{\color{red}{it}}=\alpha   X\_{\color{red}{it}}+\beta M\_{\_{\color{red}{it}}}+\sum\_{1}^{N}{\alpha\_{j}D\_{j}}+u\_{\color{red}{it}}\newline 
-Y\_{\color{red}{it}}-\bar Y\_{\color{red}{i}}=\alpha (X \_{\_{\color{red}{it}}}-\bar X \_{\color{red}{i}})+\beta (M\_{\_{\color{red}{it}}}-\bar M \_{\color{red}{i}})+(u\_{\_{\color{red}{it}}}-\bar u \_{\color{red}{i}})\newline
-Y\_{\color{red}{i,t}}-Y\_{\color{red}{i,t-1}}  =\alpha (X \_{\_{\color{red}{it}}}-X \_{\color{red}{i,t-1}})+\beta (M\_{\_{\color{red}{it}}}- M \_{\color{red}{i,t-1}})+(u\_{\_{\color{red}{it}}}- u \_{\color{red}{i,t-1}})  
+\begin{cases} Y_{\color{red}{it}}=\alpha   X_{\color{red}{it}}+\beta M_{_{\color{red}{it}}}+\sum_{1}^{N}{\alpha_{j}D_{j}}+u_{\color{red}{it}}\newline 
+Y_{\color{red}{it}}-\bar Y_{\color{red}{i}}=\alpha (X _{_{\color{red}{it}}}-\bar X _{\color{red}{i}})+\beta (M_{_{\color{red}{it}}}-\bar M _{\color{red}{i}})+(u_{_{\color{red}{it}}}-\bar u _{\color{red}{i}})\newline
+Y_{\color{red}{i,t}}-Y_{\color{red}{i,t-1}}  =\alpha (X _{_{\color{red}{it}}}-X _{\color{red}{i,t-1}})+\beta (M_{_{\color{red}{it}}}- M _{\color{red}{i,t-1}})+(u_{_{\color{red}{it}}}- u _{\color{red}{i,t-1}})  
 \end{cases}
 $$
 目标都是为了正确估计个体效应与控制变量相关时，被解释变量的系数$\alpha $，而且上面的四个估计式的参数$ \alpha $也相同：
 $$
-Y\_{\color{red}{it}}=\alpha X \_{\_{\color{red}{it}}}+\beta M\_{\_{\color{red}{it}}}+\lambda\_{\color{red}{i}}+\color{blue}{(\gamma\_{\color{red}{t}}+u^{\prime })}\\
+Y_{\color{red}{it}}=\alpha X _{_{\color{red}{it}}}+\beta M_{_{\color{red}{it}}}+\lambda_{\color{red}{i}}+\color{blue}{(\gamma_{\color{red}{t}}+u^{\prime })}\\
 $$
 
-### \*补充：Frisch-Waugh-Lovell Theorem
+### *补充：Frisch-Waugh-Lovell Theorem
 
 > 证明虚拟变量最小二乘、组内估计的系数 $\alpha$ 相同的引理为“**Frisch-Waugh-Lovell Theorem**”。  
 > 举个极简的例子：  
@@ -279,13 +279,13 @@ reg mpgResidF weightResidF
 > 个体固定效应不随时间改变，所以可以通过一阶离差、组内估计相减去除，但时间效应很难采用相同的做法，因为个体与个体分组、排序都不明确。只能采用**LSDV 法**添加 t-1 个虚拟变量。
 
 $$
-Y\_{\color{red}{it}}=\alpha    X\_{\color{red}{it}}+\beta M\_{\_{\color{red}{it}}}+\lambda\_{\color{red}{i}}+\sum\_{1}^{T}{\alpha\_{j}D\_{j}}+\color{blue}{u\_{\color{red}{it}}}
+Y_{\color{red}{it}}=\alpha    X_{\color{red}{it}}+\beta M_{_{\color{red}{it}}}+\lambda_{\color{red}{i}}+\sum_{1}^{T}{\alpha_{j}D_{j}}+\color{blue}{u_{\color{red}{it}}}
 $$
 
 如果我们假设每年时间效应相同，为固定值 $\gamma$，式子也可以简化为：
 
 $$
-Y\_{\color{red}{it}}=\alpha    X\_{\color{red}{it}}+\beta M\_{\_{\color{red}{it}}}+\lambda\_{\color{red}{i}}+\gamma t+\color{blue}{u\_{\color{red}{it}}}
+Y_{\color{red}{it}}=\alpha    X_{\color{red}{it}}+\beta M_{_{\color{red}{it}}}+\lambda_{\color{red}{i}}+\gamma t+\color{blue}{u_{\color{red}{it}}}
 $$
 **再次提醒**固定效应、随机效应整个分类都是重点关注个体效应带来的内生性问题。个体效应的控制是为了对抗个体特质的内生性（类似“辛普森悖论”的分组，因为用于分组的属性本身影响着我们要研究的模型），时间效应则没有这么强的干扰，所以都是在控制个体效应的基础上再控制时间效应，面板数据一般没有单独控制时间效应，不控制个体效应的做法。
 
@@ -300,14 +300,14 @@ $$
 要解决的问题是残差的自相关，
 
 $$
-Y\_{\color{red}{it}}=\alpha    X\_{\color{red}{it}}+\beta M\_{\_{\color{red}{it}}}+\color{blue}{\lambda_{\color{red}{i}}+u\_{\color{red}{it}}}
+Y_{\color{red}{it}}=\alpha    X_{\color{red}{it}}+\beta M_{_{\color{red}{it}}}+\color{blue}{\lambda_{\color{red}{i}}+u_{\color{red}{it}}}
 $$
 $\color{blue}{\lambda_{\color{red}{i}}+u_{\color{red}{it}}}$ 虽然与$ X_{\color{red}{it}}$ 、 $ M_{\color{red}{it}}$ 不相关，但是由于其具有个体效应，在面板数据中，**不同年份、同一个个体是自相关的**。正是**自相关这点让随机效应区别于混合 OLS**。
 
 为了彻底理清这个复合残差 $\color{blue}{\lambda_{\color{red}{i}}+u_{\color{red}{it}}}$，借助广义最小二乘（GLS）变形消除序列自相关。
 
 $$
-Y_{\color{red}{it}}-\theta\bar Y\_{\color{red}{i}}=\alpha (X \_{\_{\color{red}{it}}}-\theta\bar X \_{\color{red}{i}})+\beta (M_{_{\color{red}{it}}}-\theta\bar M \_{\color{red}{i}})+(u\_{\_{\color{red}{it}}}-\theta\bar u \_{\color{red}{i}})
+Y_{\color{red}{it}}-\theta\bar Y_{\color{red}{i}}=\alpha (X _{_{\color{red}{it}}}-\theta\bar X _{\color{red}{i}})+\beta (M_{_{\color{red}{it}}}-\theta\bar M _{\color{red}{i}})+(u_{_{\color{red}{it}}}-\theta\bar u _{\color{red}{i}})
 $$
 我们可以发现 $\theta=1$ 时，这是**固定效应（FE）** ； $\theta=0$ 时，这是**混合 OLS**。因为随机效应就是借助固定效应和混合 OLS 拆解估计随机效应的残差。
 
@@ -481,8 +481,8 @@ $$
 
 $$
 \begin{cases} 
-Y=\beta\_1 X\_1+\beta\_2 X\_2+\beta\_3D+\beta\_4 DX\_1+u \newline
-Y=\beta\_1 X\_1+\beta\_2 X\_2+\beta\_3DX +u
+Y=\beta_1 X_1+\beta_2 X_2+\beta_3D+\beta_4 DX_1+u \newline
+Y=\beta_1 X_1+\beta_2 X_2+\beta_3DX +u
 \end{cases}
 $$
 {{< admonition tip "交互项和分组回归的作用区别？" false >}}

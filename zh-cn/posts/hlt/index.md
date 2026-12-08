@@ -62,19 +62,19 @@ $$w_{ict}=\exp (\alpha+\theta(s_{ict})+f(x_{ict})+\gamma_{t}+\chi_{c}+\varepsilo
 
  **加总后的总工资**可以分解为先按照 $c$ 进行分组加总，每组里按照个体 $i$ 加总：
 
-$$\begin{aligned} \sum_{i=1}^{N_{ct}}w_{ict}=& \sum_{i=1}^{N\_{ct}}\exp(\alpha+\theta(s_{ict})+f(x_{ict})+\gamma_{t}+\chi_{c}+\varepsilon\_{ict})  \newline &=\exp(\alpha+\gamma_t+\chi_c)\underbrace{\sum_{i=1}^{N_{ct}}\exp(\theta(s_{ict})+f(x\_{ict})+\varepsilon_{ict})}\_{F_{ct}} \newline &=\exp(\alpha+\gamma_{t}+\chi\_{c})F_{ct} \end{aligned}$$
+$$\begin{aligned} \sum_{i=1}^{N_{ct}}w_{ict}=& \sum_{i=1}^{N_{ct}}\exp(\alpha+\theta(s_{ict})+f(x_{ict})+\gamma_{t}+\chi_{c}+\varepsilon_{ict})  \newline &=\exp(\alpha+\gamma_t+\chi_c)\underbrace{\sum_{i=1}^{N_{ct}}\exp(\theta(s_{ict})+f(x_{ict})+\varepsilon_{ict})}_{F_{ct}} \newline &=\exp(\alpha+\gamma_{t}+\chi_{c})F_{ct} \end{aligned}$$
 
 $F_{ct}$ 此时就是受教育经验函数 $\theta(s_{ict})$ 和工作经验函数 $f(x_{ict})$ 工资贡献总和。
 
 
 
-定义 $\bar{F}\_t=\sum_{c\in C_t}F\_{ct}$，接下来继续把**这部分分离**出去，变形如下：
+定义 $\bar{F}_t=\sum_{c\in C_t}F_{ct}$，接下来继续把**这部分分离**出去，变形如下：
 
-$$\begin{aligned} W\_{t}=& \sum\_{c\in C_{t}}\sum\_{i=1}^{N\_{ct}}w\_{ict}   \newline &=\sum\_{c\in C\_{t}}\exp(\alpha+\gamma\_{t}+\chi\_{c})F\_{ct} \newline &=\exp(\alpha)\exp(\gamma\_{t})\sum\_{c\in C\_{t}}\exp(\chi\_{c})F_{ct} \newline &=\exp(\alpha)\exp(\gamma\_{t})\bar{F}\_{t}\sum\_{c\in C_{t}}\exp(\chi\_{c})\frac{F\_{ct}}{\bar{F}\_{t}} \end{aligned}$$
+$$\begin{aligned} W_{t}=& \sum_{c\in C_{t}}\sum_{i=1}^{N_{ct}}w_{ict}   \newline &=\sum_{c\in C_{t}}\exp(\alpha+\gamma_{t}+\chi_{c})F_{ct} \newline &=\exp(\alpha)\exp(\gamma_{t})\sum_{c\in C_{t}}\exp(\chi_{c})F_{ct} \newline &=\exp(\alpha)\exp(\gamma_{t})\bar{F}_{t}\sum_{c\in C_{t}}\exp(\chi_{c})\frac{F_{ct}}{\bar{F}_{t}} \end{aligned}$$
 
 此时，工资就可以分解三部分：时间效应 $\Gamma_{t}$、工作经验和教育效应 $\bar F_{t}$、队列效应 $\bar X_{t}$。
 
-$$W_{t}=\underbrace{\exp(\gamma_{t})}\_{\Gamma_{t}}\bar F_{t}\underbrace{\sum\_{c\in C\_{t}}\exp(\chi\_{c})\frac{F\_{ct}}{\overline{F\_{t}}}}\_{\tilde{X\_{t}}}$$
+$$W_{t}=\underbrace{\exp(\gamma_{t})}_{\Gamma_{t}}\bar F_{t}\underbrace{\sum_{c\in C_{t}}\exp(\chi_{c})\frac{F_{ct}}{\overline{F_{t}}}}_{\tilde{X_{t}}}$$
 
  工作经验和教育效应都可以通过受教育年份、工作年份量化参数，但是时间效应和队列效应很难被识别，因此这样处理的目的就是**单独提炼出时间、队列效应进行研究**，于是定义：
 
@@ -100,9 +100,9 @@ $$\frac1T\sum_{t=0}^T\gamma_t=\frac1T\sum_{t=0}^T\bar{\chi}_t=0$$
 
 此时时间效应、队列效应都可以分解成**时间趋势**$g$ 和**周期性变动** $u$ ,可使用 $gt+u$ 表示，得到如下分解：
 
-$$\gamma\_{t}=g\_{\gamma}t+u\_{\gamma,t},\quad\bar{\chi}\_{t}=g\_{\bar \chi}t+u_{\bar \chi,t}$$
+$$\gamma_{t}=g_{\gamma}t+u_{\gamma,t},\quad\bar{\chi}_{t}=g_{\bar \chi}t+u_{\bar \chi,t}$$
 
-  我们使得 $g\_{\omega}=g_{\bar \gamma}+g\_{\bar{\chi}}$，最终估计就变成了 $$\omega\_t=\bar{w}\_t+g\_\omega t+u\_{\omega,t}$$
+  我们使得 $g_{\omega}=g_{\bar \gamma}+g_{\bar{\chi}}$，最终估计就变成了 $$\omega_t=\bar{w}_t+g_\omega t+u_{\omega,t}$$
 
  Deaton（1997） [^8]处理到这里就无能为力了，他只能进行枚举法处理。
 
@@ -152,7 +152,7 @@ $$
 $$
 \begin{align*} d^\ast_3 = \begin{bmatrix} 1 & -2 & 1 & 0 & 0\end{bmatrix}\newline d^\ast_4 = \begin{bmatrix} 2 & -3 & 0 & 1 & 0\end{bmatrix}\newline  d^\ast_5 = \begin{bmatrix} 3 & -4 & 0 & 0 & 1\end{bmatrix} \end{align*}
 $$
- 可以发现每个 $d_i^{\*}$ 组内之和为 0，同时 $d_i^{\*}$ 组间满足：$-(t-1) + (t-2) + 1 = 0$
+ 可以发现每个 $d_i^{*}$ 组内之和为 0，同时 $d_i^{*}$ 组间满足：$-(t-1) + (t-2) + 1 = 0$
 
 {{< /admonition >}}
 
@@ -172,7 +172,7 @@ $$
 
 此处生命周期模型中，教育年份是线性估计且容易分解，我们先忽略掉[^10]。个体编号为 $i$ ,按照生命周期进行队列分组 $c$ ， $k$ 是工作经验，等于 $t-c$。每组队列对应方程如下：
 $$
-y\_{ct}=\alpha+\beta \_kx_{ct}+\gamma\_{t}+\chi\_{c}+\varepsilon\_{ct}
+y_{ct}=\alpha+\beta _kx_{ct}+\gamma_{t}+\chi_{c}+\varepsilon_{ct}
 $$
 
 > **强调！也就说 $\beta_{\color{red}{k}}$ 的 $\color{red}{k}$ 的估计与 $\color{blue}{k=t-c}$ 密切相关！！！！我们正是利用这一点进行高阶差分估计。**
@@ -215,7 +215,7 @@ $$
 
 $[(\beta_{\color{red}{k_{j}}}- \beta_{\color{red}{k_{j-1}}})-(\beta_{\color{red}{k_{j+2}}}- \beta_{\color{red}{k_{j}}})]$ 也具有几何含义。对于式子：
 $$
-y\_{ct}=\alpha+\beta \_kx\_{ct}+\gamma\_{t}+\chi\_{c}+\varepsilon\_{ct}
+y_{ct}=\alpha+\beta _kx_{ct}+\gamma_{t}+\chi_{c}+\varepsilon_{ct}
 $$
 $[(\beta_{\color{red}{k_{j}}}- \beta_{\color{red}{k_{j-1}}})-(\beta_{\color{red}{k_{j+2}}}- \beta_{\color{red}{k_{j}}})]$ 是 $\beta _k$ 的斜率。类似于我们无法看出函数一阶导的情况，但是我们搞导了二阶导的情况，二阶导能告诉我们的，正是函数的凹凸性和增长率的边际作用。于是对于每一组 $c$ ,我们都有了它二阶斜率的估计量。
 

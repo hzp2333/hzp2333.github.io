@@ -13,26 +13,26 @@
 <span><i class="details-icon fa-solid fa-angle-right" aria-hidden=true></i></span></div><div class="details-content toc-content" id=toc-content-static></div></div><template data-toc><nav id=TableOfContents><ol><li><a href=#泛函>泛函</a></li><li><a href=#变分法>变分法</a></li><li><a href=#悬链问题>悬链问题</a></li><li><a href=#最速降线问题>最速降线问题</a></li><li><a href=#垄断经济学问题>垄断经济学问题</a></li></ol></nav></template><div class=content id=content><p>只因变分法的优美在此记录学习笔记，参考书为《动态最优化基础》（蒋中一），对经济学学习者是非常友好的动态优化入门教材。</p><p>本笔记是快速学习后的个人理解，若有不严谨之处，还请多多包涵。</p><h2 class=heading-element id=泛函><span>泛函</span>
 <a href=#%e6%b3%9b%e5%87%bd class=heading-mark><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5.0 114.95 4.95l-2.5 2.5a3.5 3.5.0 01-4.95.0.751.751.0 01.018-1.042.751.751.0 011.042-.018 1.998 1.998.0 002.83.0l2.5-2.5a2.002 2.002.0 00-2.83-2.83l-1.25 1.25a.751.751.0 01-1.042-.018.751.751.0 01-.018-1.042zm-4.69 9.64a1.998 1.998.0 002.83.0l1.25-1.25a.751.751.0 011.042.018.751.751.0 01.018 1.042l-1.25 1.25a3.5 3.5.0 11-4.95-4.95l2.5-2.5a3.5 3.5.0 014.95.0.751.751.0 01-.018 1.042.751.751.0 01-1.042.018 1.998 1.998.0 00-2.83.0l-2.5 2.5a1.998 1.998.0 000 2.83z"/></svg></a></h2><p>先来谈谈函数学习，</p><ul><li>小学时开始接触未知数 $x$，</li><li>中学时开始了解具体函数 $f(x)=ax+bx^2+c$，</li><li>高中时开始了解抽象函数 $f(x)=f(-x)、f^\prime(x)=f(x)$</li><li>大学开始了解隐函数 $y\prime=y+y\prime \prime$，解出的是一类函数。</li></ul><p>随着函数学习从具体走向抽象，我们开始掌握<strong>根据函数性质推断函数形式</strong>的能力。</p><blockquote><p>泛函中的<strong>非线性泛函</strong>，就是函数之函数，告诉特定函数特征，我们就能框定函数形式范围，最后根据约束选出最优的函数。</p><p>例如厂商选择最优的生产过程、建筑师选择最好的建筑弧线&mldr;&mldr;</p><p>以前，给定具体函数类型，我们寻找极值点；</p><p>现在，给定函数特征，我们寻找最好的具体函数。</p></blockquote><p>一般而言，一个函数的特征约束可以用 $f(t,y(t),y\prime(t))$, 可以理解为 $f(时间，状态，方向)$。</p><p>如下图，满足函数特征的从 a 到 b 的函数有三条，那条是最优的呢？于是引入了微积分算函数路径的极值。</p><p><figure><a class=lightgallery target=_blank href=/img/%e5%8f%98%e5%88%86%e6%b3%95%e9%80%9f%e9%80%9a.zh-cn-20240523094828444.webp title=满足约束的函数 data-thumbnail=/img/变分法速通.zh-cn-20240523094828444.webp data-sub-html="<h2>满足约束的函数</h2>"><img loading=lazy src=/img/变分法速通.zh-cn-20240523094828444.webp alt=满足约束的函数></a><figcaption class=image-caption>满足约束的函数</figcaption></figure></p>$$
 V(t)=\int_0^T{f(t,y,y^\prime)dt}
-$$<p>随着函数形式 $y$ 发生变化，$V(t)$ 也会产生变化，这就是泛函的分析起点，我们想要的是通过寻找 $V(t)$ 的极值和其他约束，进而从一堆函数形式 $y$ 中找到最优路径 $y^\*$</p><h2 class=heading-element id=变分法><span>变分法</span>
+$$<p>随着函数形式 $y$ 发生变化，$V(t)$ 也会产生变化，这就是泛函的分析起点，我们想要的是通过寻找 $V(t)$ 的极值和其他约束，进而从一堆函数形式 $y$ 中找到最优路径 $y^*$</p><h2 class=heading-element id=变分法><span>变分法</span>
 <a href=#%e5%8f%98%e5%88%86%e6%b3%95 class=heading-mark><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5.0 114.95 4.95l-2.5 2.5a3.5 3.5.0 01-4.95.0.751.751.0 01.018-1.042.751.751.0 011.042-.018 1.998 1.998.0 002.83.0l2.5-2.5a2.002 2.002.0 00-2.83-2.83l-1.25 1.25a.751.751.0 01-1.042-.018.751.751.0 01-.018-1.042zm-4.69 9.64a1.998 1.998.0 002.83.0l1.25-1.25a.751.751.0 011.042.018.751.751.0 01.018 1.042l-1.25 1.25a3.5 3.5.0 11-4.95-4.95l2.5-2.5a3.5 3.5.0 014.95.0.751.751.0 01-.018 1.042.751.751.0 01-1.042.018 1.998 1.998.0 00-2.83.0l-2.5 2.5a1.998 1.998.0 000 2.83z"/></svg></a></h2><p>在接触导数时，求极限使用了逼近的形式：</p>$$
 \lim_{\Delta x \rightarrow 0}{\frac{f(x+\Delta x )-f(x)}{\Delta x}}
-$$<p>这里也采用类似的引入，假设最优函数为 $y^\*$, 在其附近的一类函数使用 $y^\*+\varepsilon P(t)$ 表示。</p><blockquote><p>注意 $P(0)=P(T)=0$</p></blockquote><p><figure><a class=lightgallery target=_blank href=/img/%e5%8f%98%e5%88%86%e6%b3%95%e9%80%9f%e9%80%9a.zh-cn-20240523094806341.webp title=函数表示 data-thumbnail=/img/变分法速通.zh-cn-20240523094806341.webp data-sub-html="<h2>函数表示</h2>"><img loading=lazy src=/img/变分法速通.zh-cn-20240523094806341.webp alt=函数表示></a><figcaption class=image-caption>函数表示</figcaption></figure></p><p>于是得到如下关于 $\varepsilon$ 的式子</p>$$
-V(\varepsilon)=\int\_{0}^{T}F[t,\underbrace{y^{\*}\left(t\right)+\varepsilon p\left(t\right)}\_{y(t)},\underbrace{y^{\*}\left(t\right)+\varepsilon p^{\prime}\left(t\right)}\_{y^{'}\left(t\right)}]dt
+$$<p>这里也采用类似的引入，假设最优函数为 $y^*$, 在其附近的一类函数使用 $y^*+\varepsilon P(t)$ 表示。</p><blockquote><p>注意 $P(0)=P(T)=0$</p></blockquote><p><figure><a class=lightgallery target=_blank href=/img/%e5%8f%98%e5%88%86%e6%b3%95%e9%80%9f%e9%80%9a.zh-cn-20240523094806341.webp title=函数表示 data-thumbnail=/img/变分法速通.zh-cn-20240523094806341.webp data-sub-html="<h2>函数表示</h2>"><img loading=lazy src=/img/变分法速通.zh-cn-20240523094806341.webp alt=函数表示></a><figcaption class=image-caption>函数表示</figcaption></figure></p><p>于是得到如下关于 $\varepsilon$ 的式子</p>$$
+V(\varepsilon)=\int_{0}^{T}F[t,\underbrace{y^{*}\left(t\right)+\varepsilon p\left(t\right)}_{y(t)},\underbrace{y^{*}\left(t\right)+\varepsilon p^{\prime}\left(t\right)}_{y^{'}\left(t\right)}]dt
 $$<p>极值点一阶条件为 $\frac{dV}{d\varepsilon}=0$</p><div class="details admonition tip"><div class="details-summary admonition-title"><i class="icon fa-regular fa-lightbulb" aria-hidden=true></i>微积分求导公式<i class="details-icon fa-solid fa-angle-right" aria-hidden=true></i></div><div class=details-content><div class=admonition-content>$$
 \frac{\mathrm{d}}{\mathrm{d}t}\int_{g(t)}^{h(t)}F(x,t)\mathrm{d}x=F(h,t)\frac{\mathrm{d}h}{\mathrm{d}t}-F(g,t)\frac{\mathrm{d}g}{\mathrm{d}t}+\int_{g(t)}^{h(t)}\frac{\partial F}{\partial t}\mathrm{d}x
 $$</div></div></div>$$
 \begin{aligned}
-\frac{dV}{d\varepsilon}& =\int_{0}^{T}\frac{\partial F}{\partial\varepsilon}dt=\int_{0}^{T}\Big(\frac{\partial F}{\partial y}\frac{dy}{d\varepsilon}+\frac{\partial F}{\partial y^{\prime}}\frac{dy^{\prime}}{d\varepsilon}\Big)dt \\\\
-&=\int_{0}^{T}\Bigl[F_{y}p\left(t\right)+F_{y}p^{\prime}\left(t\right)\Bigr]dt \\\\
+\frac{dV}{d\varepsilon}& =\int_{0}^{T}\frac{\partial F}{\partial\varepsilon}dt=\int_{0}^{T}\Big(\frac{\partial F}{\partial y}\frac{dy}{d\varepsilon}+\frac{\partial F}{\partial y^{\prime}}\frac{dy^{\prime}}{d\varepsilon}\Big)dt \\
+&=\int_{0}^{T}\Bigl[F_{y}p\left(t\right)+F_{y}p^{\prime}\left(t\right)\Bigr]dt \\
 &=\int_0^TF_yp\left(t\right)dt+\color{red}{\int_0^TF_{y^{\prime}}p^{\prime}(t)dt}=0
 \end{aligned}
 $$<div class="details admonition tip"><div class="details-summary admonition-title"><i class="icon fa-regular fa-lightbulb" aria-hidden=true></i>局部转化<i class="details-icon fa-solid fa-angle-right" aria-hidden=true></i></div><div class=details-content><div class=admonition-content>$$
-\frac{dy}{d\varepsilon}=\frac{d y^{\*}\left(t\right)+\varepsilon p}{d\varepsilon}=P(t)
+\frac{dy}{d\varepsilon}=\frac{d y^{*}\left(t\right)+\varepsilon p}{d\varepsilon}=P(t)
 $$<p>同理 $\frac{dy^\prime}{d\varepsilon}=P^\prime(t)$</p></div></div></div><p>接下来对 $\color{red}{红色部分}$ 变形，使用分部积分 $\int_{t=a}^{t=b}vdu=vu\mid_{t=a}^{t=b}-\int_{t=a}^{t=b}udv\quad(u=u(t),v=v(t))$</p>$$
 \begin{align}
-& \color{red}{\int\_0^TF\_{y^{\prime}}p^{\prime}(t)dt} \\\\
-&=\begin{bmatrix}F_{y^{\prime}}p(t)\end{bmatrix}\_0^T-\int_0^Tp(t)\frac d{dt}F_{y^{\prime}}dt\\\\
-&=-\int_{0}^{T}p(t)\frac{d}{dt}F_{y^{\prime}}dt \\\\
+& \color{red}{\int_0^TF_{y^{\prime}}p^{\prime}(t)dt} \\
+&=\begin{bmatrix}F_{y^{\prime}}p(t)\end{bmatrix}_0^T-\int_0^Tp(t)\frac d{dt}F_{y^{\prime}}dt\\
+&=-\int_{0}^{T}p(t)\frac{d}{dt}F_{y^{\prime}}dt \\
 &(因为P(0)=P(T)=0,详见P(t)干扰函数的设置图像)
 \end{align}
 $$<p>将 $\color{red}{红色部分}$ 代入后可得：</p>$$
@@ -41,10 +41,10 @@ $$<p>考虑到扰动函数 $P(t)$ 可以是任意函数，因此如果要满足�
 F_y-\frac d{dt}F_{y^{\prime}}=0,t\in[0,T]
 $$<p>当方程约束只包含三个变量，也就是 $F(t,y,y^\prime)$ 时，可以具体展开得到，</p>$$
 \begin{aligned}
-\frac{dF_{y^{\prime}}}{dt}=&\frac{\partial F_{y^{\prime}}}{\partial t}+\frac{\partial F_{y^{\prime}}}{\partial y}\frac{dy}{dt}+\frac{\partial F_{y^{\prime}}}{\partial y^{\prime}}\frac{dy^{\prime}}{dt}\\\\
+\frac{dF_{y^{\prime}}}{dt}=&\frac{\partial F_{y^{\prime}}}{\partial t}+\frac{\partial F_{y^{\prime}}}{\partial y}\frac{dy}{dt}+\frac{\partial F_{y^{\prime}}}{\partial y^{\prime}}\frac{dy^{\prime}}{dt}\\
 =&amp;F_{ty^{\prime}}+F_{yy^{\prime}}y^{\prime}(t)+F_{y^{\prime}y^{\prime}}y^{\prime\prime}(t)
 \end{aligned}
-$$<p>展开得到 $F_{y^{\prime}y^{\prime}}y^{\prime\prime}(t)+F_{yy^{\prime}}y^{\prime}(t)+F_{ty^{\prime}}-F_{y}=0,t\in[0,T]$</p><div class="details admonition tip"><div class="details-summary admonition-title"><i class="icon fa-regular fa-lightbulb" aria-hidden=true></i>一道题<i class="details-icon fa-solid fa-angle-right" aria-hidden=true></i></div><div class=details-content><div class=admonition-content><p>给定泛函 $V(y)=\int_0^2(12ty+y^{\prime2})dt$</p><p>欧拉方程通解为 $y^\*(t)=t^3+c_1t+c_2$</p></div></div></div><div class="details admonition tip"><div class="details-summary admonition-title"><i class="icon fa-regular fa-lightbulb" aria-hidden=true></i>欧拉方程的推广<i class="details-icon fa-solid fa-angle-right" aria-hidden=true></i></div><div class=details-content><div class=admonition-content><p>这里只说有哪些推广，不进一步展开。</p><p>当 $F$ 泛函只含有部分变量，例如 $F(t,y\prime)、F(y,y\prime)、F(t,y)$ 时，各有快捷处理方式。</p><p>欧拉方程的核心是 $F_y-\frac d{dt}F_{y^{\prime}}=0,t\in[0,T]$</p><p>当 $F$ 泛函含多元变量，高次变量时，核心也是从这个起点进一步展开。</p></div></div></div><h2 class=heading-element id=悬链问题><span>悬链问题</span>
+$$<p>展开得到 $F_{y^{\prime}y^{\prime}}y^{\prime\prime}(t)+F_{yy^{\prime}}y^{\prime}(t)+F_{ty^{\prime}}-F_{y}=0,t\in[0,T]$</p><div class="details admonition tip"><div class="details-summary admonition-title"><i class="icon fa-regular fa-lightbulb" aria-hidden=true></i>一道题<i class="details-icon fa-solid fa-angle-right" aria-hidden=true></i></div><div class=details-content><div class=admonition-content><p>给定泛函 $V(y)=\int_0^2(12ty+y^{\prime2})dt$</p><p>欧拉方程通解为 $y^*(t)=t^3+c_1t+c_2$</p></div></div></div><div class="details admonition tip"><div class="details-summary admonition-title"><i class="icon fa-regular fa-lightbulb" aria-hidden=true></i>欧拉方程的推广<i class="details-icon fa-solid fa-angle-right" aria-hidden=true></i></div><div class=details-content><div class=admonition-content><p>这里只说有哪些推广，不进一步展开。</p><p>当 $F$ 泛函只含有部分变量，例如 $F(t,y\prime)、F(y,y\prime)、F(t,y)$ 时，各有快捷处理方式。</p><p>欧拉方程的核心是 $F_y-\frac d{dt}F_{y^{\prime}}=0,t\in[0,T]$</p><p>当 $F$ 泛函含多元变量，高次变量时，核心也是从这个起点进一步展开。</p></div></div></div><h2 class=heading-element id=悬链问题><span>悬链问题</span>
 <a href=#%e6%82%ac%e9%93%be%e9%97%ae%e9%a2%98 class=heading-mark><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5.0 114.95 4.95l-2.5 2.5a3.5 3.5.0 01-4.95.0.751.751.0 01.018-1.042.751.751.0 011.042-.018 1.998 1.998.0 002.83.0l2.5-2.5a2.002 2.002.0 00-2.83-2.83l-1.25 1.25a.751.751.0 01-1.042-.018.751.751.0 01-.018-1.042zm-4.69 9.64a1.998 1.998.0 002.83.0l1.25-1.25a.751.751.0 011.042.018.751.751.0 01.018 1.042l-1.25 1.25a3.5 3.5.0 11-4.95-4.95l2.5-2.5a3.5 3.5.0 014.95.0.751.751.0 01-.018 1.042.751.751.0 01-1.042.018 1.998 1.998.0 00-2.83.0l-2.5 2.5a1.998 1.998.0 000 2.83z"/></svg></a></h2><p>想象两个柱子间挂一根红线用于晾衣服。</p><p>建立坐标轴，将这根线绕着 x 轴绕一圈，这条线以怎样的曲度才能使绕一圈后的立体图形表面积最小呢？</p><p><figure><a class=lightgallery target=_blank href=/img/%e5%8f%98%e5%88%86%e6%b3%95%e9%80%9f%e9%80%9a.zh-cn-20240523094744425.webp title=默默无闻的晾衣线也有大道理 data-thumbnail=/img/变分法速通.zh-cn-20240523094744425.webp data-sub-html="<h2>默默无闻的晾衣线也有大道理</h2>"><img loading=lazy src=/img/变分法速通.zh-cn-20240523094744425.webp alt=默默无闻的晾衣线也有大道理></a><figcaption class=image-caption>默默无闻的晾衣线也有大道理</figcaption></figure></p><p>考虑微元的勾股定理</p>$$
 (ds)^2=(dx)^2+(dy)^2
 $$<p>可以得到线段的微分</p>$$
@@ -56,7 +56,7 @@ V(t)=\int_0^Ty(1+y^{\prime2})^{1/2}dt
 $$<p>使用欧拉方程可以得到</p>$$
 y(1+y^{\prime2})^{1/2}-yy^{\prime2}(1+y^{\prime2})^{-1/2}=c
 $$<p>简单化简（尝试分母有理化、平方等手段消灭分母的平方根），就可以得到化简后的式子</p>$$
-y^{\prime}\left(\equiv\frac{dy}{dt}\right)=\frac{1}{c}\sqrt{y^{2}-c^{2}}\\\\
+y^{\prime}\left(\equiv\frac{dy}{dt}\right)=\frac{1}{c}\sqrt{y^{2}-c^{2}}\\
 $$<p>也就是</p>$$
 \frac{cdy}{\sqrt{y^{2}-c^{2}}}=dt
 $$<p>积分可得</p>$$
@@ -70,14 +70,14 @@ $$<p><figure><a class=lightgallery target=_blank href=/img/%e5%8f%98%e5%88%86%e6
 > $$<p>自然社会，总是最优化控制！</p></blockquote><h2 class=heading-element id=最速降线问题><span>最速降线问题</span>
 <a href=#%e6%9c%80%e9%80%9f%e9%99%8d%e7%ba%bf%e9%97%ae%e9%a2%98 class=heading-mark><svg class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5.0 114.95 4.95l-2.5 2.5a3.5 3.5.0 01-4.95.0.751.751.0 01.018-1.042.751.751.0 011.042-.018 1.998 1.998.0 002.83.0l2.5-2.5a2.002 2.002.0 00-2.83-2.83l-1.25 1.25a.751.751.0 01-1.042-.018.751.751.0 01-.018-1.042zm-4.69 9.64a1.998 1.998.0 002.83.0l1.25-1.25a.751.751.0 011.042.018.751.751.0 01.018 1.042l-1.25 1.25a3.5 3.5.0 11-4.95-4.95l2.5-2.5a3.5 3.5.0 014.95.0.751.751.0 01-.018 1.042.751.751.0 01-1.042.018 1.998 1.998.0 00-2.83.0l-2.5 2.5a1.998 1.998.0 000 2.83z"/></svg></a></h2><p>试想一下，弹珠比赛中有三种滑滑梯，一个参赛选手只有一次选择机会，那么选哪种滑滑梯赛道，小球能最快到达终点呢？</p><p><figure><a class=lightgallery target=_blank href=/img/%e5%8f%98%e5%88%86%e6%b3%95%e9%80%9f%e9%80%9a.zh-cn-20240804223058150.webp title=没错，滑滑梯也藏着大道理 data-thumbnail=/img/变分法速通.zh-cn-20240804223058150.webp data-sub-html="<h2>没错，滑滑梯也藏着大道理</h2>"><img loading=lazy src=/img/变分法速通.zh-cn-20240804223058150.webp alt=没错，滑滑梯也藏着大道理></a><figcaption class=image-caption>没错，滑滑梯也藏着大道理</figcaption></figure></p><p><figure><a class=lightgallery target=_blank href=/img/%e5%8f%98%e5%88%86%e6%b3%95%e9%80%9f%e9%80%9a.zh-cn-20240523094621296.webp title=来源，北京科技馆。想象古代建筑，哪种建筑弧线更容易排水，逻辑也是一样的 data-thumbnail=/img/变分法速通.zh-cn-20240523094621296.webp data-sub-html="<h2>来源，北京科技馆。想象古代建筑，哪种建筑弧线更容易排水，逻辑也是一样的</h2>"><img loading=lazy src=/img/变分法速通.zh-cn-20240523094621296.webp alt=来源，北京科技馆。想象古代建筑，哪种建筑弧线更容易排水，逻辑也是一样的></a><figcaption class=image-caption>来源，北京科技馆。想象古代建筑，哪种建筑弧线更容易排水，逻辑也是一样的</figcaption></figure></p><p>通过能量守恒关系可以得到</p>$$
 \begin{align}
-\frac{1}{2}mv^2&=mgy\\\\
+\frac{1}{2}mv^2&=mgy\\
 v&=\sqrt{2gy}
 \end{align}
 $$<p>在悬链问题中，已经介绍过线的微元为 $ds=(1+y^{\prime2})^{1/2}dt$</p><p>所以考虑速度就是路程对时间求导</p>$$
 v=\frac{ds}{dt}=\sqrt{1+y^{\prime2}}\frac{dx}{dt}
 $$<p>联立以上方程</p>$$
 \begin{cases}
-v=\sqrt{2gy}\\\\
+v=\sqrt{2gy}\\
 v=\sqrt{1+y^{\prime2}}\frac{dx}{\mathrm{d}t}
 \end{cases}
 $$<p>得到</p>$$
@@ -88,7 +88,7 @@ $$<p>根据欧拉方程可以得到</p>$$
 2y^{\prime \prime}y+y^{\prime 2}+1=0
 $$<p>完整解法推荐<a href=https://zhuanlan.zhihu.com/p/139018146 target=_blank rel="external nofollow noopener noreferrer">参考浅谈变分法<i class="fa-solid fa-external-link-alt fa-xs ms-1 text-secondary" aria-hidden=true></i></a>，而且里面还提到了关于这个问题其他数学家的解法。</p><p>总之其中一种解的展示方法为 （$a、c$ 为任意实数）：</p>$$
 \begin{cases}
-x=a(\theta-\sin\theta)+c\\\\
+x=a(\theta-\sin\theta)+c\\
 y=a(1-\cos\theta)
 \end{cases}
 $$<blockquote><p>这个形式和摆线相关</p><p><figure><a class=lightgallery target=_blank href=/img/Cycloid_f.gif title=来源维基百科 data-thumbnail=/img/Cycloid_f.gif data-sub-html="<h2>来源维基百科</h2>"><img loading=lazy src=/img/Cycloid_f.gif alt=来源维基百科></a><figcaption class=image-caption>来源维基百科</figcaption></figure></p></blockquote><h2 class=heading-element id=垄断经济学问题><span>垄断经济学问题</span>
@@ -98,9 +98,9 @@ $$<p>代入欧拉方程可以得到</p>$$
 F_{p^{\prime}p^{\prime}}p^{\prime \prime}+F_{pp^{\prime}}p^{\prime }-F_{p}=0
 $$<p>解这种隐函数就得玩骚操作，两边同时乘以 $p^{\prime}$，然后整体变形</p>$$
 \begin{aligned}
-& \frac{d}{dt}(P^{\prime}F_{P^{\prime}}-F) \\\\
-& = \frac{d}{dt}(P^{\prime}F_{P^{\prime}}) - \frac{d}{dt}F(P,P^{\prime}) \\\\
-& = F_{P^{\prime}}P^{\prime\prime} + P^{\prime}\left(F_{PP^{\prime}}P^{\prime} + F_{P^{\prime}P^{\prime}}P^{\prime\prime}\right) - \left(F_{P}P^{\prime} + F_{P^{\prime}}P^{\prime\prime}\right) \\\\
+& \frac{d}{dt}(P^{\prime}F_{P^{\prime}}-F) \\
+& = \frac{d}{dt}(P^{\prime}F_{P^{\prime}}) - \frac{d}{dt}F(P,P^{\prime}) \\
+& = F_{P^{\prime}}P^{\prime\prime} + P^{\prime}\left(F_{PP^{\prime}}P^{\prime} + F_{P^{\prime}P^{\prime}}P^{\prime\prime}\right) - \left(F_{P}P^{\prime} + F_{P^{\prime}}P^{\prime\prime}\right) \\
 & = P^{\prime}\color{red}{\left(F_{P^{\prime}P^{\prime}}P^{\prime\prime} + F_{PP^{\prime}}P^{\prime} - F_{P}\right)}
 \end{aligned}
 $$<p>红色部分就是原式子</p><p>此时得到</p>$$
@@ -124,7 +124,7 @@ $$<p>也就是说，动态垄断中，厂商应根据这个关系式不断调整
 <button type=button class=toc-print-btn onclick=event.stopPropagation(),window.print() aria-label=打印><i class="fa-solid fa-print" aria-hidden=true></i></button></h2><div class=toc-content id=toc-content-auto></div></aside></main><div id=comments><div id=giscus class=comment><script src=https://giscus.app/client.js data-repo=hzp2333/Giscus data-repo-id=R_kgDOLbBjxA data-category=Announcements data-category-id=DIC_kwDOLbBjxM4Cdr0n data-mapping=pathname data-strict=0 data-theme=preferred_color_scheme data-reactions-enabled=1 data-emit-metadata=0 data-input-position=bottom data-lang=zh-CN data-loading=lazy crossorigin=anonymous async defer></script></div><noscript>Please enable JavaScript to view the comments powered by <a href=https://giscus.app/ rel="external nofollow noopener noreferrer">giscus</a>.</noscript></div><footer class=footer><div class=footer-container><div class=migration-footer><div class=migration-footer-links><a href=https://travel.moe/go.html title="异次元之旅 - 跃迁" target=_blank rel="noopener noreferrer"><img src=/images/badges/travel-moe.png width=24 height=24 alt=异次元之旅>异次元之旅</a>
 <a href=https://www.travellings.cn/go.html target=_blank rel="noopener noreferrer"><img src=/images/badges/travellings.gif height=20 alt=开往-友链接力 title=开往-友链接力></a>
 <a href=https://www.foreverblog.cn/ target=_blank rel="noopener noreferrer"><img src=/images/badges/foreverblog.png height=20 alt="Forever Blog"></a>
-<a href=https://www.foreverblog.cn/go.html target=_blank rel="noopener noreferrer"><img src=/images/badges/wormhole.gif height=20 alt=虫洞-跃迁-十年之约 title=虫洞-跃迁-十年之约></a></div><div class=migration-wordcount>共 107 篇文章 · 405042 字</div></div><div class=footer-bottom><div class=footer-legal><div class="footer-line copyright" itemscope itemtype=http://schema.org/CreativeWork><i class="fa-regular fa-copyright" aria-hidden=true></i>
+<a href=https://www.foreverblog.cn/go.html target=_blank rel="noopener noreferrer"><img src=/images/badges/wormhole.gif height=20 alt=虫洞-跃迁-十年之约 title=虫洞-跃迁-十年之约></a></div><div class=migration-wordcount>共 107 篇文章 · 403949 字</div></div><div class=footer-bottom><div class=footer-legal><div class="footer-line copyright" itemscope itemtype=http://schema.org/CreativeWork><i class="fa-regular fa-copyright" aria-hidden=true></i>
 <span itemprop=copyrightYear>2024 - 2026</span><span class=author itemprop=copyrightHolder>
 <a href=/zh-cn/authors/%E6%BB%91%E7%BF%94%E9%97%AA/>滑翔闪</a></span><span class="license footer-divider"><a rel="license external nofollow noopener noreffer" href=https://creativecommons.org/licenses/by-nc/4.0/ target=_blank>CC BY-NC 4.0</a></span></div><div class="footer-line beian"><span class="icp footer-divider"><a href="https://icp.gov.moe/?keyword=20244204" target=_blank rel="noopener noreferrer">萌ICP备20244204号</a></span></div></div><div class=footer-tech><div class=footer-meta><div class="footer-line statistics"><span class=site-time title=网站运行中……><i class="fa-solid fa-heartbeat animate-icon" aria-hidden=true></i><span class="ms-1 hidden">本站已运行</span><span class="run-times tabular-nums lining-nums ms-1">网站运行中……</span></span></div><div class="footer-line visitor"><span id=busuanzi_container_site_uv title=总访客数><i class="fa-regular fa-user me-1" aria-hidden=true></i><span id=busuanzi_value_site_uv><i class="fa-solid fa-spinner fa-spin" aria-hidden=true></i></span></span><span id=busuanzi_container_site_pv class=footer-divider title=总访问量><i class="fa-regular fa-eye me-1" aria-hidden=true></i><span id=busuanzi_value_site_pv><i class="fa-solid fa-spinner fa-spin" aria-hidden=true></i></span></span></div></div><div class="footer-line powered">由 <a href="https://github.com/gohugoio/hugo?v=0.169.0" target=_blank rel="external nofollow noopener noreferrer" title="Hugo 0.169.0">Hugo</a> 与 <a href="https://github.com/hugo-fixit/FixIt?v=v1.0.0-rc" target=_blank rel=external title="FixIt v1.0.0-rc">FixIt</a> 驱动</div></div></div></div></footer></div><div class=widgets><div id=mask></div><dialog id=nav-dialog aria-labelledby=nav-dialog-title closedby=any><button type=button class=nav-close-btn aria-label="Close 导航"><i class="fa-solid fa-xmark fa-lg" aria-hidden=true></i></button><div class=toc><h2 class=toc-title id=nav-dialog-title>导航</h2><tab-container type=segment><button class=tab-button type=button role=tab aria-selected=true>目录</button>
 <button class=tab-button type=button role=tab aria-selected=false>合集</button><div role=tabpanel class=tab-panel><div class=toc-content id=toc-content-drawer></div></div><div role=tabpanel class=tab-panel hidden><div class="details collection-details open"><div class="details-summary collection-summary"><i class="fa-solid fa-layer-group" aria-hidden=true></i>

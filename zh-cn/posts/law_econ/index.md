@@ -63,7 +63,7 @@
 ### 估计策略
 
 $$
-Y\_{ijct}=\alpha\_{j}+\alpha\_{ct}+\gamma Z\_{jt}^{\mathrm{post}}+X\_{ijct}^{\prime}\beta+\epsilon\_{ijct}
+Y_{ijct}=\alpha_{j}+\alpha_{ct}+\gamma Z_{jt}^{\mathrm{post}}+X_{ijct}^{\prime}\beta+\epsilon_{ijct}
 $$
 
 $$

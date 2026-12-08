@@ -72,8 +72,8 @@ $$
 the coefficient has the following economic meaning:
 $$
 \begin{align}
-\beta & = \frac{\ln Y\_{n+1}-\ln Y\_{n}}{X\_{n+1}-X\_{n}}\\
-&=\frac{\ln \frac{Y\_{n+1}}{Y\_{n}}}{X\_{n+1}-X\_{n}}=  \frac{\ln (1+\frac{Y\_{n+1}-Y\_{n}}{Y\_{n}})}{\Delta X}\\
+\beta & = \frac{\ln Y_{n+1}-\ln Y_{n}}{X_{n+1}-X_{n}}\\
+&=\frac{\ln \frac{Y_{n+1}}{Y_{n}}}{X_{n+1}-X_{n}}=  \frac{\ln (1+\frac{Y_{n+1}-Y_{n}}{Y_{n}})}{\Delta X}\\
 &= \frac{\ln (1+\Delta Y \\\% )}{\Delta X} \approx\frac{\Delta Y \\\% }{\Delta X} 
 \end{align}
 $$

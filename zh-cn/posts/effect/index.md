@@ -48,7 +48,7 @@ ATE、ATT、ITT、LATE 这部分知识在《基本无害的计量经济学》[^3
 
 $\boxed{平均处理效应}$ （average treatment effect，简称 ATE）：**直接用两组数据均值之差**作为估计量。既可以看作总体均值相减，又可以看作分组相减的均值（例如双胞胎数据估计）：
 
-$$\bar Y\_1-\bar Y\_0=\sum\_{i=1}^{N\_1}\frac{Y\_{i}(1)}{N\_1}-\sum\_{i=1}^{N\_0}\frac{Y\_{i}(0)}{N\_0}$$
+$$\bar Y_1-\bar Y_0=\sum_{i=1}^{N_1}\frac{Y_{i}(1)}{N_1}-\sum_{i=1}^{N_0}\frac{Y_{i}(0)}{N_0}$$
 
 将 $D_i$ 视为处理行为。 $D_i$ 为 1 为实验组，为 0 为对照组。产生线性方程如下：
 
@@ -60,7 +60,7 @@ $$\begin{align}Y_{i}&=\begin{cases} Y_{1i} \quad if D_i = 1 \newline Y_{0i} \qua
 
 分组相减，可得如下式子（注意红色部分）：
 
-$$\begin{aligned} &\mathbf{E}[Y_{i}\mid D_{i}=1]-\mathbf{E}[Y_{i}\mid D_{i}=0]\newline& =\color{red}{\underbrace{\mathbf{E}\lfloor Y_{1i}\mid D_{i}=1\rfloor-\mathbf{E}[Y_{0i}\mid D_{i}=1]}_{\text{处理的平均处理效应ATT}}  } \newline &+\underbrace{\mathbf{E}[Y\_{0i}\mid D\_{i}=1]-\mathbf{E}[Y\_{0i}\mid D\_{i}=0]}\_{偏误} \end{aligned}$$
+$$\begin{aligned} &\mathbf{E}[Y_{i}\mid D_{i}=1]-\mathbf{E}[Y_{i}\mid D_{i}=0]\newline& =\color{red}{\underbrace{\mathbf{E}\lfloor Y_{1i}\mid D_{i}=1\rfloor-\mathbf{E}[Y_{0i}\mid D_{i}=1]}_{\text{处理的平均处理效应ATT}}  } \newline &+\underbrace{\mathbf{E}[Y_{0i}\mid D_{i}=1]-\mathbf{E}[Y_{0i}\mid D_{i}=0]}_{偏误} \end{aligned}$$
 
  其中 $\mathbf{E}[Y_{0i}\mid D_{i}=1]$ 是我们主动添加的，是想要却无法直接找到的另一个”平行宇宙“——**假如**$\mathbf{E}[Y_{\color{blue}{1i}}\mid D_{i}=1]$ 部分群体，在平行世界没有没有接受处理，他们的状态表示为 $\mathbf{E}[Y_{\color{blue}{0i}}\mid D_{i}=1]$, 也就是 Rubin 想找到的“潜在结果”。
 
@@ -70,9 +70,9 @@ $\color{red}{\mathbf{E}\lfloor Y_{1i}\mid D_{i}=1\rfloor-\mathbf{E}[Y_{0i}\mid D
 
 $$
 \begin{aligned}   
-&\mathbf{E}[Y\_{i}\mid D\_{i}=1]-\mathbf{E}[Y\_{i}\mid D\_{i}=0]\\\\  & ={\underbrace{\mathbf{E}\lfloor Y\_{1i}\mid D\_{i}=0\rfloor-\mathbf{E}[Y\_{0i}\mid D\_{i}=0]}\_{\text{对照组的平均处理效应ATU}}  }\\\\
-&+\underbrace{\operatorname{E}[Y\_{1i}\mid D\_{i}=1]-\operatorname{E}[Y\_{1i}\mid D\_{i}=0]}_{\operatorname*{\text{选择性偏误}}} 
-\end{aligned}\\\\
+&\mathbf{E}[Y_{i}\mid D_{i}=1]-\mathbf{E}[Y_{i}\mid D_{i}=0]\\  & ={\underbrace{\mathbf{E}\lfloor Y_{1i}\mid D_{i}=0\rfloor-\mathbf{E}[Y_{0i}\mid D_{i}=0]}_{\text{对照组的平均处理效应ATU}}  }\\
+&+\underbrace{\operatorname{E}[Y_{1i}\mid D_{i}=1]-\operatorname{E}[Y_{1i}\mid D_{i}=0]}_{\operatorname*{\text{选择性偏误}}} 
+\end{aligned}\\
 $$
 
 
@@ -100,7 +100,7 @@ RCT 全称为 Randomized controlled trial，代表 $\boxed{随机试验}$，**�
 
 此时 ATE 估计得到了有效的简化：
 
-$$\begin{aligned} &\mathbf{E}[Y\_{1i}\mid D\_{i}=1]-\mathbf{E}[Y\_{0i}\mid D\_{i}=1]\newline&=ATT =\mathbf{E}[\mathbf{Y}\_{1i}-\mathbf{Y}\_{0i}\mid D\_{i}=1]  \newline &=ATE=\mathbf{E}[Y\_{1i}-Y\_{0i}] \end{aligned}$$
+$$\begin{aligned} &\mathbf{E}[Y_{1i}\mid D_{i}=1]-\mathbf{E}[Y_{0i}\mid D_{i}=1]\newline&=ATT =\mathbf{E}[\mathbf{Y}_{1i}-\mathbf{Y}_{0i}\mid D_{i}=1]  \newline &=ATE=\mathbf{E}[Y_{1i}-Y_{0i}] \end{aligned}$$
 
  进一步通过**回归式子**来估计：
 
@@ -112,7 +112,7 @@ $$\begin{aligned}&\operatorname{\mathbf{E}}[Y_i\mid D_i=1]=\alpha+\rho+\operator
 
  可以得到两者相减
 
-$$\begin{aligned}&\operatorname{\mathbf{E}}[Y\_i\mid D\_i=1]-\operatorname{\mathbf{E}}[Y\_i\mid D\_i=0]\newline &=\underbrace{\rho}_\text{处理效应}+\underbrace{\operatorname{\mathbf{E}}[\eta\_i\mid D\_i=1]-\operatorname{\mathbf{E}}[\eta\_i\mid D\_i=0]}\_\text{选择性偏误}\end{aligned}$$
+$$\begin{aligned}&\operatorname{\mathbf{E}}[Y_i\mid D_i=1]-\operatorname{\mathbf{E}}[Y_i\mid D_i=0]\newline &=\underbrace{\rho}_\text{处理效应}+\underbrace{\operatorname{\mathbf{E}}[\eta_i\mid D_i=1]-\operatorname{\mathbf{E}}[\eta_i\mid D_i=0]}_\text{选择性偏误}\end{aligned}$$
 
  选择偏差 $\eta_i\ne0$ 时，意味着残差和 $D_i$ 相关。我们强调随机试验，就是希望随机干预试验能够使得二者无关，消除这种选择偏差。所以当满足随机试验时，$\eta_i=0$, $ATE\xrightarrow{RCT}ATT$。
 
@@ -166,7 +166,7 @@ $$ITT=\pi_CITT_C+\pi_AITT_A+\pi_NITT_N+\pi_DITT_D$$
 
 加入假设后，我们就直接得到了 LATE：
 
-$$\mathrm{LATE}=\mathrm{CATE}\_{\mathcal{C}}=\frac{\mathrm{ITT}}{\pi\_{\mathcal{C}}}$$
+$$\mathrm{LATE}=\mathrm{CATE}_{\mathcal{C}}=\frac{\mathrm{ITT}}{\pi_{\mathcal{C}}}$$
 
 此时估计如下：
 

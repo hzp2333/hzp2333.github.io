@@ -61,17 +61,17 @@ $$w_{ict}=\exp (\alpha+\theta(s_{ict})+f(x_{ict})+\gamma_{t}+\chi_{c}+\varepsilo
 
 The **aggregate total wage** can be decomposed into sums grouped first by $c$, and within each group, summed over individuals $i$:
 
-$$\begin{aligned} \sum_{i=1}^{N_{ct}}w_{ict}=& \sum_{i=1}^{N\_{ct}}\exp(\alpha+\theta(s_{ict})+f(x_{ict})+\gamma_{t}+\chi_{c}+\varepsilon\_{ict})  \newline &=\exp(\alpha+\gamma_t+\chi_c)\underbrace{\sum_{i=1}^{N_{ct}}\exp(\theta(s_{ict})+f(x\_{ict})+\varepsilon_{ict})}\_{F_{ct}} \newline &=\exp(\alpha+\gamma_{t}+\chi\_{c})F_{ct} \end{aligned}$$
+$$\begin{aligned} \sum_{i=1}^{N_{ct}}w_{ict}=& \sum_{i=1}^{N_{ct}}\exp(\alpha+\theta(s_{ict})+f(x_{ict})+\gamma_{t}+\chi_{c}+\varepsilon_{ict})  \newline &=\exp(\alpha+\gamma_t+\chi_c)\underbrace{\sum_{i=1}^{N_{ct}}\exp(\theta(s_{ict})+f(x_{ict})+\varepsilon_{ict})}_{F_{ct}} \newline &=\exp(\alpha+\gamma_{t}+\chi_{c})F_{ct} \end{aligned}$$
 
 $F_{ct}$ at this point represents the total wage contribution of both the education experience function $\theta(s_{ict})$ and the work experience function $f(x_{ict})$.
 
-Define $\bar{F}\_t = \sum*{c\in C\_t} F\_{ct}$, then proceed to separate **this part** out, transforming it as follows:
+Define $\bar{F}_t = \sum*{c\in C_t} F_{ct}$, then proceed to separate **this part** out, transforming it as follows:
 
-$$\begin{aligned} W\_{t}=& \sum\_{c\in C_{t}}\sum\_{i=1}^{N\_{ct}}w\_{ict}   \newline &=\sum\_{c\in C\_{t}}\exp(\alpha+\gamma\_{t}+\chi\_{c})F\_{ct} \newline &=\exp(\alpha)\exp(\gamma\_{t})\sum\_{c\in C\_{t}}\exp(\chi\_{c})F_{ct} \newline &=\exp(\alpha)\exp(\gamma\_{t})\bar{F}\_{t}\sum\_{c\in C_{t}}\exp(\chi\_{c})\frac{F\_{ct}}{\bar{F}\_{t}} \end{aligned}$$
+$$\begin{aligned} W_{t}=& \sum_{c\in C_{t}}\sum_{i=1}^{N_{ct}}w_{ict}   \newline &=\sum_{c\in C_{t}}\exp(\alpha+\gamma_{t}+\chi_{c})F_{ct} \newline &=\exp(\alpha)\exp(\gamma_{t})\sum_{c\in C_{t}}\exp(\chi_{c})F_{ct} \newline &=\exp(\alpha)\exp(\gamma_{t})\bar{F}_{t}\sum_{c\in C_{t}}\exp(\chi_{c})\frac{F_{ct}}{\bar{F}_{t}} \end{aligned}$$
 
 At this point, wages can be decomposed into three parts: time effect $\Gamma_{t}$, the effect of work experience and education $\bar F_{t}$, and cohort effect $\bar X_{t}$.
 
-$$W_{t}=\underbrace{\exp(\gamma_{t})}\_{\Gamma_{t}}\bar F_{t}\underbrace{\sum\_{c\in C\_{t}}\exp(\chi\_{c})\frac{F\_{ct}}{\overline{F\_{t}}}}\_{\tilde{X\_{t}}}$$
+$$W_{t}=\underbrace{\exp(\gamma_{t})}_{\Gamma_{t}}\bar F_{t}\underbrace{\sum_{c\in C_{t}}\exp(\chi_{c})\frac{F_{ct}}{\overline{F_{t}}}}_{\tilde{X_{t}}}$$
 
 The effects of work experience and education can be quantified through the years of education and work, but identifying the time effect and cohort effect is challenging. Therefore, the purpose of this approach is to **isolate and study the time and cohort effects separately**. Hence, we define:
 
@@ -95,9 +95,9 @@ The original paper only stated that $\bar{\omega}$ is "an appropriately chosen c
 
 At this time, both the time effect and the queue effect can be decomposed into **time trend**$g$ and **periodic change** $u$, which can be expressed by $gt+u$, and the following decomposition is obtained:
 
-$$\gamma\_{t}=g\_{\gamma}t+u\_{\gamma,t},\quad\bar{\chi}\_{t}=g\_{\bar \chi}t+u_{\bar \chi,t}$$
+$$\gamma_{t}=g_{\gamma}t+u_{\gamma,t},\quad\bar{\chi}_{t}=g_{\bar \chi}t+u_{\bar \chi,t}$$
 
-We make $g\_{\omega}=g_{\bar \gamma}+g\_{\bar{\chi}}$, and the final estimate becomes $$\omega\_t=\bar{w} \_t+g\_\omega t+u\_{\omega,t}$$
+We make $g_{\omega}=g_{\bar \gamma}+g_{\bar{\chi}}$, and the final estimate becomes $$\omega_t=\bar{w} _t+g_\omega t+u_{\omega,t}$$
 
  Deaton (1997) [^8] is unable to do anything at this point. He can only perform enumeration processing.
 
@@ -147,7 +147,7 @@ Generate $d^\ast_t = d_t + (t-2) d_1 - (t-1)d_2$
 $$
 \begin{align*} d^\ast_3 = \begin{bmatrix} 1 & -2 & 1 & 0 & 0\end{bmatrix}\newline d^\ast_4 = \begin{bmatrix} 2 & -3 & 0 & 1 & 0\end{bmatrix}\newline d^\ast_5 = \begin{bmatrix} 3 & -4 & 0 & 0 & 1\end{bmatrix} \end{align*}
 $$
- It can be found that the sum within each $d_i^{\*}$ group is 0, and at the same time, the sum between $d_i^{\*}$ groups satisfies: $-(t-1) + (t-2) + 1 = 0$
+ It can be found that the sum within each $d_i^{*}$ group is 0, and at the same time, the sum between $d_i^{*}$ groups satisfies: $-(t-1) + (t-2) + 1 = 0$
 
 {{< /admonition >}}
 
@@ -170,7 +170,7 @@ Direct regression will have the problem of **collinearity** - **age + year of bi
 
 In the life cycle model here, the years of education are linear estimates and easy to decompose, so we ignore [^10] for now. The individual number is $i$, and the queue is grouped $c$ according to the life cycle. $k$ is the work experience, which is equal to $t-c$. The corresponding equations for each group of queues are as follows:
 $$
-y\_{ct}=\alpha+\beta \_kx_{ct}+\gamma\_{t}+\chi\_{c}+\varepsilon\_{ct}
+y_{ct}=\alpha+\beta _kx_{ct}+\gamma_{t}+\chi_{c}+\varepsilon_{ct}
 $$
 
 > **Emphasis! In other words, the estimate of $\color{red}{k}$ of $\beta_{\color{red}{k}}$ is closely related to $\color{blue}{k=t-c}$! ! ! ! We take advantage of this to perform high-order difference estimation. **
@@ -213,7 +213,7 @@ We can find that this high-order difference does not contain time effect $\gamma
 
 $[(\beta_{\color{red}{k_{j}}}- \beta_{\color{red}{k_{j-1}}})-(\beta_{\color{red}{k_{ j+2}}}- \beta_{\color{red}{k_{j}}})]$ also has geometric meaning. For the formula:
 $$
-y\_{ct}=\alpha+\beta \_kx\_{ct}+\gamma\_{t}+\chi\_{c}+\varepsilon\_{ct}
+y_{ct}=\alpha+\beta _kx_{ct}+\gamma_{t}+\chi_{c}+\varepsilon_{ct}
 $$
 $[(\beta_{\color{red}{k_{j}}}- \beta_{\color{red}{k_{j-1}}})-(\beta_{\color{red}{k_{ j+2}}}- \beta_{\color{red}{k_{j}}})]$ is the slope of $\beta _k$. It is similar to the situation where we cannot see the first derivative of a function, but we have derived the second derivative. What the second derivative can tell us is the concavity and convexity of the function and the marginal effect of the growth rate. So for each set of $c$, we have an estimator of its second-order slope.
 

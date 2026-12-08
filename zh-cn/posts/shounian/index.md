@@ -70,7 +70,7 @@ $$
 
 强分布收敛是点点分布收敛，弱分布收敛是去掉间断点只考虑 $F(x)$ 的连续分布。
 
-表示为$ \mathbb{P}(X_n\leqslant a)\to\mathbb{P}(X\leqslant a) $也就是$ \lim_{n\to\infty}F_n (x)=F (x)$ 。
+表示为 $\mathbb{P}(X_n\leqslant a)\to\mathbb{P}(X\leqslant a)$ 也就是$\lim_{n\to\infty}F_n (x)=F (x)$  。
 
 $\boxed{ 中心极限定理 }$ 说的是这样一件事：**一定条件**[^5]下，独立随机变量和的 $Y_n=\sum_{n}^{i=1}{X_i}$ 分布函数会趋于正态分布。
 
@@ -149,16 +149,18 @@ $$
 在 $k=k^*$ 时，对 $\dot{k}（k）$ 作一阶**泰勒展开近似**
 
 $$
-\dot{k}\simeq\[\frac{\partial\dot{k}(k)}{\partial k}|\_{k=k^{\*}}\](k-k^{\*})=-\lambda[k(t)-k^{\*}]
+\dot{k}\simeq[\frac{\partial\dot{k}(k)}{\partial k}|_{k=k^{*}}](k-k^{*})=-\lambda[k(t)-k^{*}]
 $$
 
 $$
-\begin{aligned} 
-&\lambda\equiv-\frac{\partial\dot{k}(k)}{\partial k}\Bigg|\_{k=k^{\*}}\newline
-& =-\left\[sf^{\prime}(k^{\*})-(n+g+\delta)\right\]  \newline 
-&=(n+g+\delta)-sf^{\prime}(k^{\*}) \newline 
-&=(n+g+\delta)-\frac{(n+g+\delta)k^{\*}f^{\prime}(k^{\*})}{f(k^{\*})} \newline 
-&=\[1-\alpha_{k}(k^{\*})\](n+g+\delta)\newline 
+\begin{aligned}
+&\lambda \equiv -\frac{\partial \dot{k}(k)}{\partial k}
+\Bigg|_{k=k^{*}} \\
+&= -\left[sf^{\prime}(k^{*})-(n+g+\delta)\right] \\
+&= (n+g+\delta)-sf^{\prime}(k^{*}) \\
+&= (n+g+\delta)
+-\frac{(n+g+\delta)k^{*}f^{\prime}(k^{*})}{f(k^{*})} \\
+&= [1-\alpha_k(k^{*})](n+g+\delta)
 \end{aligned}
 $$
 
@@ -214,11 +216,6 @@ $$
 
 > 发现的比较有趣的研究是以什么标准聚类分类俱乐部，比如以“中等收入陷阱”为聚类分类标准建模[^12]。
 > Du （2017） （这位居然是山东大学的）引入了 Stata 包来执行 [Phillips 和 Sul (2007)](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0262.2007.00811.x) 的计量经济学收敛分析和俱乐部聚类算法。
-> 分组依据思想大概如下
->
-> $$
-> \lim_{ x\rightarrow +\infty}{\frac{X_j}{X_i}}\rightarrow1
-> $$
 >
 > 想详细看数学推导[^14]的可以点击他们的名字的超链接看。
 

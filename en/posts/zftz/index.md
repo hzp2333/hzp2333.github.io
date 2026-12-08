@@ -46,12 +46,12 @@ One distinctive feature of *Moonshot: Public R&D and Growth* is that it makes fu
 Triple difference:
 
 $$
-\begin{equation} \begin{aligned} Y_{ijt} =  \beta\_1 &+ \beta_2 High\\\_Space\\\_Capability_{ij<1958} \times SpaceRace_t \\\\
-& + \beta_3 High\\\_Space\\\_Capability\_{ij<1958} \times Post\\\_SpaceRace_t \\\\
-& + {\color{red}{\beta_4}} High\\\_Space\\\_Capability\_{ij<1958} \times SpaceRace \times Space\\\_Industry\_j \\\\
-& +  {\color{red}{\beta\_5}}  High\\\_Space\\\_Capability\\\_{ij<1958} \times Post\\\_SpaceRace\_t \times Space\\\_Industry_j \\\\
-& + TotalPre\\\_1958Patents\_{ij} \times \gamma\_t \\\\
-& + \delta\_i + \theta\_j + \gamma\_t + v\_{ijt} \end{aligned} \end{equation}
+\begin{equation} \begin{aligned} Y_{ijt} =  \beta_1 &+ \beta_2 High_Space_Capability_{ij<1958} \times SpaceRace_t \\
+& + \beta_3 High_Space_Capability_{ij<1958} \times Post_SpaceRace_t \\
+& + {\color{red}{\beta_4}} High_Space_Capability_{ij<1958} \times SpaceRace \times Space_Industry_j \\
+& +  {\color{red}{\beta_5}}  High_Space_Capability_{ij<1958} \times Post_SpaceRace_t \times Space_Industry_j \\
+& + TotalPre_1958Patents_{ij} \times \gamma_t \\
+& + \delta_i + \theta_j + \gamma_t + v_{ijt} \end{aligned} \end{equation}
 $$
 
 ${\color{red}{\beta_4}}$ captures the effect during the investment period.
@@ -175,7 +175,7 @@ Those effects lasted at least into the 1970s, driven mainly by agglomeration for
 ### Identification strategy
 
 $$
-\ln(Patents)\_{ict}=\sum\_{t=1931}^{1970}\beta\_t\cdot\ln(OSRDrate)\_{ic}\cdot Year\_t+\alpha_{ic}+\delta\_t+\varepsilon\_{ict}
+\ln(Patents)_{ict}=\sum_{t=1931}^{1970}\beta_t\cdot\ln(OSRDrate)_{ic}\cdot Year_t+\alpha_{ic}+\delta_t+\varepsilon_{ict}
 $$
 
 i is county, c is patent class, and t is year. Standard errors are clustered at the county level.
@@ -217,7 +217,7 @@ The paper has much more to discuss, but I will just sketch a few ideas here:
 The paper separates the two by comparing the United States, the United Kingdom, and France.
 
 $$
-\begin{aligned} \ln(Patents)\_{ict} = & \sum\_{q=1}^4 \beta\_q \cdot 1\\{Country\_i = US\\}  \cdot 1\\{Class\_c \in \text{quartile } q\\} \cdot 1 \\{t > 1945 \\} \\\\ & + Country\_i \times Class\_c \\\\ & + Country\_i \times Post\_t \\\\ & + Class\_c \times Post\_t \\\\ & + \varepsilon\_{ict} \end{aligned}
+\begin{aligned} \ln(Patents)_{ict} = & \sum_{q=1}^4 \beta_q \cdot 1\{Country_i = US\}  \cdot 1\{Class_c \in \text{quartile } q\} \cdot 1 \{t > 1945 \} \\ & + Country_i \times Class_c \\ & + Country_i \times Post_t \\ & + Class_c \times Post_t \\ & + \varepsilon_{ict} \end{aligned}
 $$
 ![Cross-country comparison](/img/政府一次性投资与产业长期发展.zh-cn-20241215145332839.webp)
 ## How to present papers

@@ -141,7 +141,7 @@ $$
 $$
 \mathrm{E_{j}=-\frac{1}{\ln n}\sum_{i=1}^{n}p_{ij}\ln p_{ij}}
 $$
-$p\_{ij} $就是每个样本在总体指标下的占比
+$p_{ij} $就是每个样本在总体指标下的占比
 
 $$
 p_{ij}=\frac{X_{ij}}{\sum_{i=1}^{n}X_{i}} 
@@ -237,11 +237,11 @@ egen Score=rowtotal(Score_*)   //求和
 
 计算每个指标内部的变异系数，然后把每组指标的变异系数占比作为权重。
 $$
-v\_i=\frac{\delta}{\bar x\_{i}}  
+v_i=\frac{\delta}{\bar x_{i}}  
 $$
 
 $$
-w\_i = \frac{v\_i}{\sum \_{i}^{n} v\_i}
+w_i = \frac{v_i}{\sum _{i}^{n} v_i}
 $$
 ### 2、变异系数法 stata 代码
 
@@ -496,7 +496,7 @@ loadingplot, factors(4) yline(0) xline(0) //荷载图
 
 [^1]: 赵涛, 张智, 梁上坤. 数字经济、创业活跃度与高质量发展——来自中国城市的经验证据\[J\]. 管理世界,2020,36 （10）: 65-76. DOI: 10.19744/j.cnki. 11-1235/f.2020.0154.
 [^2]: Shannon, C. E. （2001）. A mathematical theory of communication. ACM SIGMOBILE mobile computing and communications review, 5 （1）, 3-55.
-[^3]:https://en.wikipedia.org/wiki/Entropy\_(information\_theory)
+[^3]:https://en.wikipedia.org/wiki/Entropy_(information_theory)
 [^4]: [https://mp.weixin.qq.com/s/H-wFZOxWPUdwJBkpASu8bw](https://mp.weixin.qq.com/s/H-wFZOxWPUdwJBkpASu8bw)
 
 ---

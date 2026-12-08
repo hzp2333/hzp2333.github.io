@@ -38,7 +38,7 @@ $$
 范里安教材中常用的几何求解方法为：
 
 $$
-\large \bbox[#def,10px,border: 5px solid]{\frac{\Delta x\_2}{\Delta x\_1}=-\frac{MP\_1(x\_1^{\*},x\_2^{\*})}{MP\_2(x\_1^{\*},x\_2^{\*})}=-\frac{w\_1}{w\_2}}
+\large \bbox[#def,10px,border: 5px solid]{\frac{\Delta x_2}{\Delta x_1}=-\frac{MP_1(x_1^{*},x_2^{*})}{MP_2(x_1^{*},x_2^{*})}=-\frac{w_1}{w_2}}
 $$
 
 ---
@@ -140,7 +140,7 @@ $$
 范里安中常用的几何求解方法为：
 
 $$
-\large \bbox[#def,10px,border: 5px solid]{\frac{\Delta x_2}{\Delta x_1}=-\frac{MU_1(x_1^{\*},x_2^{\*})}{MU_2(x_1^{\*},x_2^{\*})}=-\frac{p_1}{p_2}}
+\large \bbox[#def,10px,border: 5px solid]{\frac{\Delta x_2}{\Delta x_1}=-\frac{MU_1(x_1^{*},x_2^{*})}{MU_2(x_1^{*},x_2^{*})}=-\frac{p_1}{p_2}}
 $$
 
 ---
@@ -211,13 +211,14 @@ $$
 > 第 3 题
 > 考虑两个消费者，两种商品的经济，消费者效用禀赋如下。
 >
-> $$
-> \begin{aligned}
-> u^{1}（x_{1},x_{2}）&=\min\{x_{1},x_{2}\}&e^{1}=（30,0） \newline
-> \nu^{2}\left（p,y\right）&=\frac{y}{2\sqrt{p_{1}p_{2}}}&e^{2}=（0,20）\end{aligned}
-> $$
->
-> 求发现瓦尔拉斯均衡
+$$
+\begin{aligned}
+u^1(x_1,x_2) &= \min\{x_1,x_2\}
+& e^1 &= (30,0) \\
+u^2(p,y) &= \frac{y}{2\sqrt{p_1p_2}}
+& e^2 &= (0,20)
+\end{aligned}
+ $$ 求发现瓦尔拉斯均衡
 
 消费者 1 的马歇尔需求：
 

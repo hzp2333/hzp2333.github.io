@@ -37,7 +37,7 @@ The necessary and sufficient condition for forming a triangle is that the sum of
 
 Thus, we get the inequality constraints:
 $$
-\begin{cases} 0<a-x-y<x+y\\\\ 0<x<a-x-y\\\\ 0<y<x+(a-x-y) \end{cases} \stackrel{\text{Simplified}}{\longrightarrow}  \begin{cases} \frac{a}{2}<x+y<a\\\\ 0<x<\frac{a}{2}\\\\ 0<y<\frac{a}{2} \end{cases}
+\begin{cases} 0<a-x-y<x+y\\ 0<x<a-x-y\\ 0<y<x+(a-x-y) \end{cases} \stackrel{\text{Simplified}}{\longrightarrow}  \begin{cases} \frac{a}{2}<x+y<a\\ 0<x<\frac{a}{2}\\ 0<y<\frac{a}{2} \end{cases}
 $$
 Now, use $x$ and $y$ to establish a coordinate system and look at the area (similar to linear programming).
 
@@ -63,7 +63,7 @@ When the needle intersects a parallel line, take the midpoint of the needle and 
 The constraints for the parameters are:
 
 $$
- \begin{cases}  0 \le x \le d/2\\\\ 0 \le \alpha \le \pi \end{cases}
+ \begin{cases}  0 \le x \le d/2\\ 0 \le \alpha \le \pi \end{cases}
 $$
 Establish a coordinate system using these two parameters.
 
@@ -72,7 +72,7 @@ Establish a coordinate system using these two parameters.
 Then, use calculus to find the area of the shaded region and divide it by the area of the rectangle to get the corresponding probability.
 
 $$
-P (A) = \frac{S_A}{S_\Omega}     = \frac{\int_0^\pi \frac{l}{2} \!sin \alpha \, \mathrm{d} \alpha}{\frac{d}{2} \pi}     = \frac{2l}{d\pi}\\\\
+P (A) = \frac{S_A}{S_\Omega}     = \frac{\int_0^\pi \frac{l}{2} \!sin \alpha \, \mathrm{d} \alpha}{\frac{d}{2} \pi}     = \frac{2l}{d\pi}\\
 $$
 When $2l=d$, $P (A) =\frac{1}{\pi}$.
 
@@ -102,11 +102,11 @@ Mao Shisong's probability textbook provides an example when explaining condition
 ### 2.1 Introduction: Conditional Probability
 
 $$
-P(A|B)=\frac{P(AB)}{P(B)}\stackrel{\text{Multiplication Formula}}{\longrightarrow}  P(AB) = P(B) P(A|B)\\\\
+P(A|B)=\frac{P(AB)}{P(B)}\stackrel{\text{Multiplication Formula}}{\longrightarrow}  P(AB) = P(B) P(A|B)\\
 $$
 
 $$
-\text{Total Probability Formula: } P(A) = \sum_{i=1}^n P(B_i) P(A | B_i)\\\\
+\text{Total Probability Formula: } P(A) = \sum_{i=1}^n P(B_i) P(A | B_i)\\
 $$
 
 $$
@@ -186,7 +186,7 @@ Assume the villagers' initial impression of the boy is $P(B)=0.8$, $P(\overline{
 First, substitute the villagers' perspective of conditional probability, and assume initial values:
 
 $$
-\begin{cases} \text{The boy is trustworthy and lies: } P(A|B)=0.1\\\\ \text{The boy is untrustworthy and lies: } P(A|\overline{B})=0.5 \end{cases}\\
+\begin{cases} \text{The boy is trustworthy and lies: } P(A|B)=0.1\\ \text{The boy is untrustworthy and lies: } P(A|\overline{B})=0.5 \end{cases}\\
 $$
 After the boy lies, the villagers will reassess their trust in the boy, so the premise is that the boy has lied, and trust is represented as $P(B|A)$.
 
@@ -194,7 +194,7 @@ After **the first lie**, substitute into Bayes' equation:
 
 $$
 \begin{align*}  
-P(B|A) & = \frac{P(B)P(A|B)}{P(B)P(A|B) + P(\bar B)P(A|\bar B) } \\\\   
+P(B|A) & = \frac{P(B)P(A|B)}{P(B)P(A|B) + P(\bar B)P(A|\bar B) } \\   
 & = \frac{0.8\times0.1}{0.8\times0.1 + 0.2\times0.5} = 0.444 
 \end{align*}
 $$
@@ -202,11 +202,11 @@ That is, the villagers' trust in the boy changes as follows:
 
 $$
 \text{Prior Probability} 
-\begin{cases} P(B)=0.8\\\\ 
+\begin{cases} P(B)=0.8\\ 
 P(\overline{B})=0.2 
 \end{cases} 
 \stackrel{\text{After one lie}}{\longrightarrow}\text{Posterior Probability} 
-\begin{cases} P(B|A)=0.444\\\\ 
+\begin{cases} P(B|A)=0.444\\ 
 P(\overline{B}|A)=0.556 
 \end{cases}
 $$

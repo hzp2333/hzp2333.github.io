@@ -141,7 +141,7 @@ The calculation of information entropy is:
 $$
 \mathrm{E_{j}=-\frac{1}{\ln n}\sum_{i=1}^{n}p_{ij}\ln p_{ij}}
 $$
-$p\_{ij} $ is the proportion of each sample in the overall indicator.
+$p_{ij} $ is the proportion of each sample in the overall indicator.
 
 $$
 p_{ij}=\frac{X_{ij}}{\sum_{i=1}^{n}X_{i}} 
@@ -236,11 +236,11 @@ Save time and effort. The coefficient of variation $\boxed{Coefficient\ of\ Vari
 
 Calculate the coefficient of variation for each indicator, and then use the proportion of the coefficient of variation as the weight.
 $$
-v\_i=\frac{\delta}{\bar x\_{i}}  
+v_i=\frac{\delta}{\bar x_{i}}  
 $$
 
 $$
-w\_i = \frac{v\_i}{\sum \_{i}^{n} v\_i}
+w_i = \frac{v_i}{\sum _{i}^{n} v_i}
 $$
 
 ### 2. Coefficient of Variation Method Stata Code

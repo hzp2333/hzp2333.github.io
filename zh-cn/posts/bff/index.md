@@ -34,7 +34,7 @@ $$
 V(t)=\int_0^T{f(t,y,y^\prime)dt}
 $$
 
-随着函数形式 $y$ 发生变化，$V(t)$ 也会产生变化，这就是泛函的分析起点，我们想要的是通过寻找 $V(t)$ 的极值和其他约束，进而从一堆函数形式 $y$ 中找到最优路径 $y^\*$
+随着函数形式 $y$ 发生变化，$V(t)$ 也会产生变化，这就是泛函的分析起点，我们想要的是通过寻找 $V(t)$ 的极值和其他约束，进而从一堆函数形式 $y$ 中找到最优路径 $y^*$
 
 ## 变分法
 
@@ -44,7 +44,7 @@ $$
 \lim_{\Delta x \rightarrow 0}{\frac{f(x+\Delta x )-f(x)}{\Delta x}}
 $$
 
-这里也采用类似的引入，假设最优函数为 $y^\*$, 在其附近的一类函数使用 $y^\*+\varepsilon P(t)$ 表示。
+这里也采用类似的引入，假设最优函数为 $y^*$, 在其附近的一类函数使用 $y^*+\varepsilon P(t)$ 表示。
 
 > 注意 $P(0)=P(T)=0$
 
@@ -53,7 +53,7 @@ $$
 于是得到如下关于 $\varepsilon$ 的式子
 
 $$
-V(\varepsilon)=\int\_{0}^{T}F[t,\underbrace{y^{\*}\left(t\right)+\varepsilon p\left(t\right)}\_{y(t)},\underbrace{y^{\*}\left(t\right)+\varepsilon p^{\prime}\left(t\right)}\_{y^{'}\left(t\right)}]dt
+V(\varepsilon)=\int_{0}^{T}F[t,\underbrace{y^{*}\left(t\right)+\varepsilon p\left(t\right)}_{y(t)},\underbrace{y^{*}\left(t\right)+\varepsilon p^{\prime}\left(t\right)}_{y^{'}\left(t\right)}]dt
 $$
 
 极值点一阶条件为 $\frac{dV}{d\varepsilon}=0$
@@ -68,8 +68,8 @@ $$
 
 $$
 \begin{aligned}
-\frac{dV}{d\varepsilon}& =\int_{0}^{T}\frac{\partial F}{\partial\varepsilon}dt=\int_{0}^{T}\Big(\frac{\partial F}{\partial y}\frac{dy}{d\varepsilon}+\frac{\partial F}{\partial y^{\prime}}\frac{dy^{\prime}}{d\varepsilon}\Big)dt  \\\\
-&=\int_{0}^{T}\Bigl[F_{y}p\left(t\right)+F_{y}p^{\prime}\left(t\right)\Bigr]dt \\\\
+\frac{dV}{d\varepsilon}& =\int_{0}^{T}\frac{\partial F}{\partial\varepsilon}dt=\int_{0}^{T}\Big(\frac{\partial F}{\partial y}\frac{dy}{d\varepsilon}+\frac{\partial F}{\partial y^{\prime}}\frac{dy^{\prime}}{d\varepsilon}\Big)dt  \\
+&=\int_{0}^{T}\Bigl[F_{y}p\left(t\right)+F_{y}p^{\prime}\left(t\right)\Bigr]dt \\
 &=\int_0^TF_yp\left(t\right)dt+\color{red}{\int_0^TF_{y^{\prime}}p^{\prime}(t)dt}=0
 \end{aligned}
 $$
@@ -77,7 +77,7 @@ $$
 {{< admonition tip "局部转化" false >}}
 
 $$
-\frac{dy}{d\varepsilon}=\frac{d y^{\*}\left(t\right)+\varepsilon p}{d\varepsilon}=P(t)
+\frac{dy}{d\varepsilon}=\frac{d y^{*}\left(t\right)+\varepsilon p}{d\varepsilon}=P(t)
 $$
 
 同理 $\frac{dy^\prime}{d\varepsilon}=P^\prime(t)$
@@ -88,9 +88,9 @@ $$
 
 $$
 \begin{align}
-& \color{red}{\int\_0^TF\_{y^{\prime}}p^{\prime}(t)dt} \\\\
-&=\begin{bmatrix}F_{y^{\prime}}p(t)\end{bmatrix}\_0^T-\int_0^Tp(t)\frac d{dt}F_{y^{\prime}}dt\\\\
-&=-\int_{0}^{T}p(t)\frac{d}{dt}F_{y^{\prime}}dt \\\\
+& \color{red}{\int_0^TF_{y^{\prime}}p^{\prime}(t)dt} \\
+&=\begin{bmatrix}F_{y^{\prime}}p(t)\end{bmatrix}_0^T-\int_0^Tp(t)\frac d{dt}F_{y^{\prime}}dt\\
+&=-\int_{0}^{T}p(t)\frac{d}{dt}F_{y^{\prime}}dt \\
 &(因为P(0)=P(T)=0,详见P(t)干扰函数的设置图像)
 \end{align}
 $$
@@ -113,7 +113,7 @@ $$
 
 $$
 \begin{aligned}
-\frac{dF_{y^{\prime}}}{dt}=&\frac{\partial F_{y^{\prime}}}{\partial t}+\frac{\partial F_{y^{\prime}}}{\partial y}\frac{dy}{dt}+\frac{\partial F_{y^{\prime}}}{\partial y^{\prime}}\frac{dy^{\prime}}{dt}\\\\
+\frac{dF_{y^{\prime}}}{dt}=&\frac{\partial F_{y^{\prime}}}{\partial t}+\frac{\partial F_{y^{\prime}}}{\partial y}\frac{dy}{dt}+\frac{\partial F_{y^{\prime}}}{\partial y^{\prime}}\frac{dy^{\prime}}{dt}\\
 =&F_{ty^{\prime}}+F_{yy^{\prime}}y^{\prime}(t)+F_{y^{\prime}y^{\prime}}y^{\prime\prime}(t)
 \end{aligned}
 $$
@@ -123,7 +123,7 @@ $$
 {{< admonition tip "一道题" false >}}
 给定泛函 $V(y)=\int_0^2(12ty+y^{\prime2})dt$
 
-欧拉方程通解为 $y^\*(t)=t^3+c_1t+c_2$
+欧拉方程通解为 $y^*(t)=t^3+c_1t+c_2$
 
 {{< /admonition >}}
 
@@ -182,7 +182,7 @@ $$
 简单化简（尝试分母有理化、平方等手段消灭分母的平方根），就可以得到化简后的式子
 
 $$
-y^{\prime}\left(\equiv\frac{dy}{dt}\right)=\frac{1}{c}\sqrt{y^{2}-c^{2}}\\\\
+y^{\prime}\left(\equiv\frac{dy}{dt}\right)=\frac{1}{c}\sqrt{y^{2}-c^{2}}\\
 $$
 
 也就是
@@ -235,7 +235,7 @@ $$
 
 $$
 \begin{align}
-\frac{1}{2}mv^2&=mgy\\\\
+\frac{1}{2}mv^2&=mgy\\
 v&=\sqrt{2gy}
 \end{align}
 $$
@@ -252,7 +252,7 @@ $$
 
 $$
 \begin{cases}
-v=\sqrt{2gy}\\\\
+v=\sqrt{2gy}\\
 v=\sqrt{1+y^{\prime2}}\frac{dx}{\mathrm{d}t}
 \end{cases}
 $$
@@ -281,7 +281,7 @@ $$
 
 $$
 \begin{cases}
-x=a(\theta-\sin\theta)+c\\\\
+x=a(\theta-\sin\theta)+c\\
 y=a(1-\cos\theta)
 \end{cases}
 $$
@@ -312,9 +312,9 @@ $$
 
 $$
 \begin{aligned}
-& \frac{d}{dt}(P^{\prime}F_{P^{\prime}}-F) \\\\
-& = \frac{d}{dt}(P^{\prime}F_{P^{\prime}}) - \frac{d}{dt}F(P,P^{\prime}) \\\\
-& = F_{P^{\prime}}P^{\prime\prime} + P^{\prime}\left(F_{PP^{\prime}}P^{\prime} + F_{P^{\prime}P^{\prime}}P^{\prime\prime}\right) - \left(F_{P}P^{\prime} + F_{P^{\prime}}P^{\prime\prime}\right) \\\\
+& \frac{d}{dt}(P^{\prime}F_{P^{\prime}}-F) \\
+& = \frac{d}{dt}(P^{\prime}F_{P^{\prime}}) - \frac{d}{dt}F(P,P^{\prime}) \\
+& = F_{P^{\prime}}P^{\prime\prime} + P^{\prime}\left(F_{PP^{\prime}}P^{\prime} + F_{P^{\prime}P^{\prime}}P^{\prime\prime}\right) - \left(F_{P}P^{\prime} + F_{P^{\prime}}P^{\prime\prime}\right) \\
 & = P^{\prime}\color{red}{\left(F_{P^{\prime}P^{\prime}}P^{\prime\prime} + F_{PP^{\prime}}P^{\prime} - F_{P}\right)}
 \end{aligned}
 $$

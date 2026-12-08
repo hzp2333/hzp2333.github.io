@@ -90,7 +90,7 @@ from gensim import corpora
 from gensim.models import LdaModel
 
 # Global configuration parameters
-DOCS_GLOB = r'D:\\PyTorch_practice\\博客分析\\数据\\原始博客\\*.md'   # Document path pattern
+DOCS_GLOB = r'D:\\PyTorch_practice\\博客分析\\数据\\原始博客*.md'   # Document path pattern
 STOPWORDS_PATH = r'D:\\PyTorch_practice\\博客分析\\数据\\设置\\分词stop.txt'  # Optional stopwords file
 OUTPUT_DIR = r'D:\\PyTorch_practice\\博客分析\\数据\\结果输出\\'       # Unified output folder
 NO_BELOW = 5  # Words with frequency below this threshold will be filtered

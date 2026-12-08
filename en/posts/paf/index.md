@@ -86,19 +86,19 @@ The treated group is urban workers; the control group is rural workers.
 
 $$
 \begin{aligned}y
-\_{igtr}^{SR}&= \alpha^{SR}+\beta\big(RURAL
-\_{g}^{SR}\times POST
-\_{t}^{SR}\big)\\\\&+ \gamma RURAL
-\_{g}^{SR}+\lambda_{t}^{SR}+\phi
-\_{r}^{SR}+\psi^{\prime}\mathbf{X}
-\_{igtr}^{SR}+\epsilon_{igtr}^{SR}
+_{igtr}^{SR}&= \alpha^{SR}+\beta\big(RURAL
+_{g}^{SR}\times POST
+_{t}^{SR}\big)\\ &+ \gamma RURAL
+_{g}^{SR}+\lambda_{t}^{SR}+\phi
+_{r}^{SR}+\psi^{\prime}\mathbf{X}
+_{igtr}^{SR}+\epsilon_{igtr}^{SR}
 \end{aligned}
 $$
 - Subscripts: r region, g rural-urban group, i individual, t year, r state.
 - $y_{igtr}^{SR}$: the short-run effect. Gave birth within one year of the survey year.
 - $RURAL_{g}^{SR}$: dummy for rural-worker women.
 - $POST_{t}^{SR}$: dummy for the July 1991 rural pension policy reform.
-- $\mathbf{X}\_{igtr}^{SR}$: controls for individual, job, family, and region-level characteristics.
+- $\mathbf{X}_{igtr}^{SR}$: controls for individual, job, family, and region-level characteristics.
 - Effects: time effects $\lambda_{t}^{SR}$, individual effects $\phi_{r}^{SR}$, robust clustering at the federal-state level.
 
 The pension reform lowered fertility in the short run;
@@ -110,11 +110,11 @@ Treat the DID (differences in the pension-reform policy implementation) as an in
 
 First stage:
 $$
-\begin{aligned}\ln(pensionwealth)\_{igtr}&= \sigma^{SR}+\theta\big(RURAL\_{g}^{SR}\times POST\_{t}^{SR}\big)\\\\&+\eta RURAL\_{g}^{SR}+\delta\_{t}^{SR}+\tau\_{r}^{SR}+\kappa^{\prime}\mathbf{X}\_{igtr}^{SR}+\mu\_{igtr}^{SR}\end{aligned}
+\begin{aligned}\ln(pensionwealth)_{igtr}&= \sigma^{SR}+\theta\big(RURAL_{g}^{SR}\times POST_{t}^{SR}\big)\\ &+\eta RURAL_{g}^{SR}+\delta_{t}^{SR}+\tau_{r}^{SR}+\kappa^{\prime}\mathbf{X}_{igtr}^{SR}+\mu_{igtr}^{SR}\end{aligned}
 $$
 Second stage:
 $$
-\begin{aligned}y\_{igtr}^{SR}&=\alpha^{SR}+\beta\ln\left(\widehat{pensionwealth}\right)\_{igrt}\\\\&+\gamma RURAL\_g^{SR}+\lambda\_t^{SR}+\phi\_r^{SR}+\psi^{\prime}\mathbf{X}\_{igtr}^{SR}+\epsilon\_{igtr}^{SR}\end{aligned}
+\begin{aligned}y_{igtr}^{SR}&=\alpha^{SR}+\beta\ln\left(\widehat{pensionwealth}\right)_{igrt}\\ &+\gamma RURAL_g^{SR}+\lambda_t^{SR}+\phi_r^{SR}+\psi^{\prime}\mathbf{X}_{igtr}^{SR}+\epsilon_{igtr}^{SR}\end{aligned}
 $$
 
 ##### Event study
@@ -124,13 +124,13 @@ On event studies, see *[Econometrics: Event Studies 1](https://blog.huaxiangshan
 > In short, an event study can be viewed as the dynamic treatment effect of difference-in-differences. In terms of the equation, this means time-slicing the policy variable $POST_{t}^{SR}$ and expanding it into $\sum YEAR_T^{LR}$.
 
 $$
-\begin{aligned}y\_{igtr}^{LR}&=\alpha^{LR}+\sum_{t=-16}^{23}\beta_t\big(RURAL\_g^{LR}\times YEAR_t^{LR}\big)\\\\&+\gamma RURAL_g^{LR}+\lambda\_t^{LR}+\phi\_r^{LR}+\psi^{\prime}\mathbf{X}\_{iglr}^{LR}+\epsilon\_{iglr}^{LR},\end{aligned}
+\begin{aligned}y_{igtr}^{LR}&=\alpha^{LR}+\sum_{t=-16}^{23}\beta_t\big(RURAL_g^{LR}\times YEAR_t^{LR}\big)\\ &+\gamma RURAL_g^{LR}+\lambda_t^{LR}+\phi_r^{LR}+\psi^{\prime}\mathbf{X}_{iglr}^{LR}+\epsilon_{iglr}^{LR},\end{aligned}
 $$
 - Subscripts: r region, g rural-urban group, i individual, t year, r state.
 - $y_{igtr}^{LR}$: the long-run effect. Total number of children at age 45.
 - $RURAL_{g}^{LR}$: dummy for rural-worker women.
 - $YEAR_{t}^{LR}$: policy-time dummy.
-- $\mathbf{X}\_{igtr}^{SR}$: controls for years of education, marriage dummy, and lifetime labor supply.
+- $\mathbf{X}_{igtr}^{SR}$: controls for years of education, marriage dummy, and lifetime labor supply.
 - Effects: cohort effects $\lambda_{t}^{LR}$, individual effects $\phi_{r}^{LR}$, robust clustering at the federal-state level.
 
 > In the difference-in-differences part, $\lambda_{t}$ is the survey-year time dummy, a time effect representing the technology level, medical level, and infrastructure at the time the data were collected;

@@ -92,11 +92,11 @@
 ## 估计策略
 
 $$
-Y\_i=\beta\_0+\beta\_1Chongqing\_i+f(geographiclocation_i)+\epsilon\_i
+Y_i=\beta_0+\beta_1Chongqing_i+f(geographiclocation_i)+\epsilon_i
 $$
 
 $$
-Y\_{i}\equiv ln(0.01+LightIntensity\_{i,2013})-ln(0.01+LightIntensity\_{i,1996})
+Y_{i}\equiv ln(0.01+LightIntensity_{i,2013})-ln(0.01+LightIntensity_{i,1996})
 $$
 
 - $Y_i$: 为夜间灯光数据估计出的经济增长率。

@@ -124,7 +124,7 @@ $$
 
 $$
 \begin{cases}
-\text{Survival sector:}X=AL_A^{1-\gamma_A}H_A^{\gamma_A} \\\\
+\text{Survival sector:}X=AL_A^{1-\gamma_A}H_A^{\gamma_A} \\
 \text{Utility sector:}Y=BL_B^{1-\gamma_B}H_B^{\gamma_B}
 \end{cases}
 $$
@@ -145,9 +145,9 @@ $$
 
 $$
 \begin{cases}
-\text{Survival sector:}&X=AL_1^{1-\gamma}H_1^\gamma\\\\
-\text{Utility sector:}&Y=BL_2^{1-\gamma}H_2^\gamma\\\\
-\text{Land:}&L_1+L_2=L\\\\
+\text{Survival sector:}&X=AL_1^{1-\gamma}H_1^\gamma\\
+\text{Utility sector:}&Y=BL_2^{1-\gamma}H_2^\gamma\\
+\text{Land:}&L_1+L_2=L\\
 \text{Labor:}&H_1+H_2=H&
 \end{cases}
 $$
@@ -173,29 +173,29 @@ $$
 \frac{\partial V}{\partial L_1}=\frac{(1-\gamma)(1-\beta)}{L_1}-\frac{(1-\gamma)\beta}{L-L_1}=0
 $$
 $$
-L_1^\*=(1-\beta)L,\quad L_2^\*=\beta L
+L_1^*=(1-\beta)L,\quad L_2^*=\beta L
 $$
 Likewise,
 
 $$
 \frac{\partial V}{\partial H_1}=\frac{\gamma(1-\beta)}{H_1}-\frac{\gamma\beta}{H-H_1}=0
 $$
-$$H_1^\*=(1-\beta)H,\quad H_2^\*=\beta H$$
+$$H_1^*=(1-\beta)H,\quad H_2^*=\beta H$$
 After deciding the factors, next substitute into the product decision $X=AL_1^{1-\gamma}H_1^\gamma$.
 
 $$
-\begin{aligned}X^{\*}&=A\left(L_{1}^{\*}\right)^{1-\gamma}(H_{1}^{\*})^{\gamma}=A[(1-\beta)L]^{1-\gamma}[(1-\beta)H]^{\gamma}\\\\&=A\left(1-\beta\right)L^{1-\gamma}H^{\gamma}\end{aligned}
+\begin{aligned}X^{*}&=A\left(L_{1}^{*}\right)^{1-\gamma}(H_{1}^{*})^{\gamma}=A[(1-\beta)L]^{1-\gamma}[(1-\beta)H]^{\gamma}\\ &=A\left(1-\beta\right)L^{1-\gamma}H^{\gamma}\end{aligned}
 $$ For the per capita level, divide by H again,
 
 $$
 \begin{aligned}
-x&=A(1-\beta)\left(\frac{H}{L}\right)^{\gamma-1} \\\\ y&=B\beta\left(\frac{H}{L}\right)^{\gamma-1}
+x&=A(1-\beta)\left(\frac{H}{L}\right)^{\gamma-1} \\ y&=B\beta\left(\frac{H}{L}\right)^{\gamma-1}
 \end{aligned}
 $$
 After the product decision, substitute into the utility $U=x^{1-\beta}y^{\beta}$,
 
 $$
-\begin{aligned}\mathrm{U}&=A\left(\frac{H}{L}\right)^{\gamma-1}\left(\frac{B}{A}\right)^\beta(1-\beta)^{1-\beta}\beta^\beta\\\\&=x\left(\frac{B}{A}\right)^\beta\left(\frac{\beta}{1-\beta}\right)^\beta\end{aligned}
+\begin{aligned}\mathrm{U}&=A\left(\frac{H}{L}\right)^{\gamma-1}\left(\frac{B}{A}\right)^\beta(1-\beta)^{1-\beta}\beta^\beta\\ &=x\left(\frac{B}{A}\right)^\beta\left(\frac{\beta}{1-\beta}\right)^\beta\end{aligned}
 $$
 
 {{< admonition type=question  title="Why factor out x" open=false >}}
@@ -282,7 +282,7 @@ For a factor X, the macro factor X changes with time (X(t)).
 Differentiate ln(X) with respect to t.
 
 $$
-\begin{aligned}&\frac{d\ln X(t)}{dt}=\frac{d\ln X(t)}{dX(t)}\frac{dX(t)}{dt}\\\\&=\frac{\frac{dX(t)}{X(t)}}{dt}=\frac{\dot{X}(t)}{X(t)}=g(\text{growth rate})\end{aligned}
+\begin{aligned}&\frac{d\ln X(t)}{dt}=\frac{d\ln X(t)}{dX(t)}\frac{dX(t)}{dt}\\ &=\frac{\frac{dX(t)}{X(t)}}{dt}=\frac{\dot{X}(t)}{X(t)}=g(\text{growth rate})\end{aligned}
 $$
 
 {{< /admonition >}}

@@ -87,7 +87,7 @@ For example, the following differential equations reflect the relationship betwe
 
 $$
 \begin{cases}
-\dot{\varepsilon}=-{\varepsilon }h\left\( \theta \right\)\\\\
+\dot{\varepsilon}=-{\varepsilon }h\left\( \theta \right\)\\
 \dot{\theta}=-{\theta }g\left\( \varepsilon \right\)
 \end{cases}
 $$

@@ -120,7 +120,7 @@
 作者模型计算的平衡增长路径为：
 
 $$
-g\_{社会福利}=\beta(g\_{效应品}-g\_{生存品})
+g_{社会福利}=\beta(g_{效应品}-g_{生存品})
 $$
 
 > 在经济增长（宏观经济学）的相关研究中， $g$ 一般代表增长率。平衡增长路径就是基于模型解出增长率的变化过程。
@@ -151,7 +151,7 @@ $$
 
 $$
 \begin{cases}
-\dot{\varepsilon}=-{\varepsilon }h\left\( \theta \right\)\\\\
+\dot{\varepsilon}=-{\varepsilon }h\left\( \theta \right\)\\
 \dot{\theta}=-{\theta }g\left\( \varepsilon \right\)
 \end{cases}
 $$

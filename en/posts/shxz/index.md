@@ -112,7 +112,7 @@ In probability theory, we used sets to represent event outcome ranges. The term 
 
 Some advanced microeconomic reasoning relies on sets as the space for decision elements:
 
-Let the **set of social individuals** be $I=\\{ 1,2,\ldots, n \\}, n\geqslant2$.
+Let the **set of social individuals** be $I=\{ 1,2,\ldots, n \}, n\geqslant2$.
 
 $x, y \in X$ are **resource sets**, allocated to individuals $a_i$, i.e., $\sum_i^n a_i=X_i$.
 
@@ -163,7 +163,7 @@ Therefore, we need to establish axiomatic conditions for social welfare function
 - **Unrestricted domain**: Every individual preference yields social preferences (social preferences must at least satisfy transitivity and completeness)
 - **Non-dictatorship**: Supplement: anonymity imposes stronger constraints than non-dictatorship.
 - **Pareto principle**: $\forall i\in A, x\succ_{i}y \rightarrow x\succ y$
-- **Independence**: $\forall x, y\in X$ when $x\succ y$ holds, any $i\in I$'s preferences outside $\\{x, y\\}$ do not affect the social preference outcome $x\succ y$. Independence actually simplifies the model, limiting voters' considered information to current choices; this constraint is weaker than neutrality.
+- **Independence**: $\forall x, y\in X$ when $x\succ y$ holds, any $i\in I$'s preferences outside $\{x, y\}$ do not affect the social preference outcome $x\succ y$. Independence actually simplifies the model, limiting voters' considered information to current choices; this constraint is weaker than neutrality.
 
 Now we can introduce a voting scheme — **Borda count**.
 
