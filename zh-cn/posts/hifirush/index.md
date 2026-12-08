@@ -14,8 +14,6 @@
 
 {{< music url="/music/Shuichi Kobori - So This Is Where the Magic Happens.mp3" name="So This Is Where the Magic Happens" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
 
-{{< music url="/music/Shuichi Kobori - The Pulse.mp3" name=" The Pulse" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
-
 {{< music url="/music/Shuichi Kobori - The Rush.mp3" name="The Rush" artist="Shuichi Kobori" cover="/images/hifirush.png" >}} 
 
 {{< music url="/music/The Glass Pyramids - My Heart Feels No Pain.mp3" name=" My Heart Feels No Pain" artist="The Glass Pyramids" cover="/images/hifirush.png" >}} 
@@ -139,7 +137,7 @@ HIFI-RUSH 延续了美漫的表达方式，夸张的动作表现、鲜明的色�
 ![JOJO梗](/img/感受节拍.zh-cn-1795928510612.webp)
 
 
-![迈克尔杰克逊梗](/img/感受节拍.zh-cn-1795928561283.webp)
+![迈克尔杰克逊世界巡演梗](/img/感受节拍.zh-cn-1795928561283.webp)
 不要因为看起来音游+快速动作的结合而觉得本作怪异，相信我，当你随着游戏体验开始感受节奏，你会感受到不一样的战斗快感！这正是这个游戏通过全方位设计想达成的**引导艺术**——**感受节拍**！
 
 
