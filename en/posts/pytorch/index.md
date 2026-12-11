@@ -64,6 +64,6 @@ and download `MSVC v143-VS 2022 C++x64/x86 生成工具(最新)` inside it.
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/pytorch/  
 

@@ -3255,6 +3255,6 @@ plt.show()
 
 ---
 
-> 作者: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> 作者: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/zh-cn/posts/cpws_stata/  
 

@@ -87,6 +87,6 @@ For those who insist on knocking at the truth of life, for those who acknowledge
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/fs4/  
 

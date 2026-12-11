@@ -170,6 +170,6 @@ A(自给自足)--引入绝对和相对比较优势-->B(国际贸易)--引入博�
 
 ---
 
-> 作者: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> 作者: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/zh-cn/posts/yxk1/  
 

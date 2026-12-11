@@ -690,6 +690,6 @@ For the most official maps, see: [Standard Map Service](http://bzdt.ch.mnr.gov.c
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/statagis/  
 

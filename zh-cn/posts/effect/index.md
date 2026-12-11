@@ -223,6 +223,6 @@ ATE 和 LATE 是我们所求的，是我们渴望平行世界那样完善的对�
 
 ---
 
-> 作者: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> 作者: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/zh-cn/posts/effect/  
 

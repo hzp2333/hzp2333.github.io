@@ -60,6 +60,6 @@ smoothScroll 默认设置是英文参数，当引入 APIayer 播放音乐后，�
 
 ---
 
-> 作者: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> 作者: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/zh-cn/posts/toc/  
 

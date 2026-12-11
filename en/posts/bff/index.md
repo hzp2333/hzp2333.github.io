@@ -298,6 +298,6 @@ In other words, in dynamic monopoly, firms should continuously adjust their prof
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/bff/  
 

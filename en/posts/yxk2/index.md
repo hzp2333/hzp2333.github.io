@@ -65,6 +65,6 @@ In 1987 my dissertation was approved at my defense, after which I went to the Ec
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/yxk2/  
 

@@ -651,6 +651,6 @@ https://www.zhihu.com/question/329908379/answer/1943305925965374152 ），我已
 
 ---
 
-> 作者: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> 作者: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/zh-cn/posts/lda_gephi/  
 

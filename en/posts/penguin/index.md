@@ -113,6 +113,6 @@ Keep running, along the Penguin Highway, until you reach the world’s end!
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/penguin/  
 

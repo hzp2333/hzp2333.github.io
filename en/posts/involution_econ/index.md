@@ -99,6 +99,6 @@ China's main tax revenue is the value-added tax (VAT), which is levied on the pl
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/involution_econ/  
 

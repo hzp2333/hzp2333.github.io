@@ -371,6 +371,6 @@ $P$ 为有孩子后的基因遗传利益，$C$ 为自己付出的成本。
 
 ---
 
-> 作者: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> 作者: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/zh-cn/posts/selfishgene/  
 

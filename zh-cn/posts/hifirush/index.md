@@ -153,6 +153,6 @@ HIFI-RUSH 延续了美漫的表达方式，夸张的动作表现、鲜明的色�
 
 ---
 
-> 作者: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> 作者: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/zh-cn/posts/hifirush/  
 

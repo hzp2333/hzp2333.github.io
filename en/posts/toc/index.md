@@ -60,6 +60,6 @@ Then comment out `aplayerJS: aplayer@1.10.1/dist/APlayer.min.js`.
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/toc/  
 

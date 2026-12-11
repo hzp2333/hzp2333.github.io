@@ -152,6 +152,6 @@ Don't write this one off as weird just because it's rhythm games plus fast actio
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/hifirush/  
 

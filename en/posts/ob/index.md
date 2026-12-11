@@ -239,6 +239,6 @@ Beyond that, Obsidian was originally meant to help people build a knowledge syst
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/ob/  
 

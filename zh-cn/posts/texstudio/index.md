@@ -174,6 +174,6 @@ Texstudio 支持行内预览。`alt+p` 启动，但是可能和其他模板渲�
 
 ---
 
-> 作者: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> 作者: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/zh-cn/posts/texstudio/  
 

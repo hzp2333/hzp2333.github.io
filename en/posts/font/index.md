@@ -108,6 +108,6 @@ Local preview worked fine, but after I deployed to GitHub Pages the about page r
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/font/  
 

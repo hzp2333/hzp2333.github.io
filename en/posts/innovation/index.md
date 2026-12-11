@@ -74,6 +74,6 @@ Third, putting the two together, a real leap may need two conditions. One, a str
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/innovation/  
 

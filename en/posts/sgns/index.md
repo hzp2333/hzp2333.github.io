@@ -144,6 +144,6 @@ As shown in the images, we had perfect sunny weather during our ascent with snow
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/sgns/  
 

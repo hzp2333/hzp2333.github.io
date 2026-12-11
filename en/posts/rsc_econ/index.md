@@ -250,6 +250,6 @@ Transfer payment data indicates that the gap in transfer payments began to widen
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/rsc_econ/  
 

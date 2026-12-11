@@ -165,6 +165,6 @@ So even with frictionless population mobility, the resulting urban pattern may s
 
 ---
 
-> Author: [滑翔闪](https://github.com/hzp2333/hzp2333.github.io)  
+> Author: [滑翔闪](https://blog.huaxiangshan.com/)  
 > URL: https://blog.huaxiangshan.com/en/posts/kjzz_econ/  
 
