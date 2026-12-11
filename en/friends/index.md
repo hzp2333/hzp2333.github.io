@@ -42,7 +42,7 @@
 
 ```yaml
 - nickname: HXS
-  avatar: https://blog.huaxiangshan.com/images/avatar.png
+  avatar: https://blog.huaxiangshan.com/images/avatar.webp
   url: https://blog.huaxiangshan.com/
   description: An unaffiliated wanderer, basically a solo trainee
 ```

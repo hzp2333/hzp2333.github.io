@@ -47,7 +47,7 @@
 
 ```yaml
 - nickname: 滑翔闪
-  avatar: https://blog.huaxiangshan.com/images/avatar.png
+  avatar: https://blog.huaxiangshan.com/images/avatar.webp
   url: https://blog.huaxiangshan.com/
   description: 无门无派，是个散修，俗称个人练习生
 ```
