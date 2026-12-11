@@ -1,4 +1,4 @@
-# 经济期刊 JDE 随国人发表增多而变水了吗
+# 经济期刊 JDE 随国人发表增多而变水了吗？
 
 
 发展经济学领域顶刊《journal of development economics》在国内被看作**领域顶刊守门员**[^1]。最近，国内各种炒作微信号越来越多震惊党标题😂：《xx 高校博士发 JDE》、《奇思妙想，国人 JDE！》、《破纪录！双非首个 JDE!》......
@@ -57,9 +57,9 @@ JDE 期刊每个卷次发表并没有固定的规模，因此波动从个位数�
 
 ![JDE作者的投稿比例](/img/jde.zh-cn-1796964284821.webp)
 
-世界银行的 David McKenzie 披露了 JDE 机构投稿比例。国内的投稿比例也在增加，2026 年已经居于榜首（数据来源：[David McKenzie](https://blogs.worldbank.org/en/impactevaluations/the-state-of-development-journals-2026--more-than-16-000-submiss?utm_source=chatgpt.com)）。中国 JDE 的发表增长其实相对与投稿增长是放缓的。
+世界银行的 David McKenzie 披露了 JDE 机构投稿比例。**国内的投稿比例也在增加**，2026 年已经居于榜首（数据来源：[David McKenzie](https://blogs.worldbank.org/en/impactevaluations/the-state-of-development-journals-2026--more-than-16-000-submiss?utm_source=chatgpt.com)）。中国 JDE 的发表增长其实相对与投稿增长是放缓的。
 
-Other Asis 当中，其实印度的增长趋势也不可忽视。
+Other Asis 当中，其实**印度**的增长趋势也不可忽视。
 ### 中国高校
 
 ![中国、美国、中美合作的高校对比](/img/jde.zh-cn-1796956120820.webp)
