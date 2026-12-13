@@ -28,6 +28,7 @@
 - 《[微观经济学笔记](https://blog.huaxiangshan.com/%E5%BE%AE%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%AC%94%E8%AE%B0.pdf)》：笔记分享。
 - 《[宏观经济学笔记](https://blog.huaxiangshan.com/%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%AC%94%E8%AE%B0.pdf)》：笔记分享。
 - 《[SCM与RCM?因果框架简要比较](https://blog.huaxiangshan.com/%E5%9B%A0%E6%9E%9C%E6%A1%86%E6%9E%B6.pdf)》：笔记分享。
+- 《[NBER2025-2026年摘要](https://blog.huaxiangshan.com/NBER2025-2026年摘要.pdf)》：笔记分享。
 
 
 ### 对世界的呐喊：
