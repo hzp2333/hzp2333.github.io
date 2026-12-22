@@ -1,9 +1,9 @@
 # The Conceit of Economics 2: Beyond Conceit
 
 
-A year ago I wrote "[The conceit of economics: some recent thoughts](https://blog.huaxiangshan.com/zh-cn/posts/fs3/)."
+Two years ago I wrote "[The conceit of economics: some recent thoughts](https://blog.huaxiangshan.com/zh-cn/posts/fs3/)."
 
-A year later[^9], I have a few thoughts that go a step further.
+Two years later[^9], I have a few thoughts that go a step further.
 
 ## The Coase Question
 
